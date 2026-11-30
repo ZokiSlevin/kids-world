@@ -1,12 +1,22 @@
-# Kids World v1.0.16 — Discovery Universe
+# Kids World v1.0.17 — Adventure Universe
 
-21 igra u tri kategorije. Potpuno lokalno igranje, bez računa, Cloud Savea ili vanjskih API-ja. Sačuvani su postojeći podaci i ilustracije.
+24 igre u tri kategorije. Potpuno lokalno igranje, bez računa, Cloud Savea ili vanjskih API-ja. Sačuvani su postojeći podaci i ilustracije.
 
 ## Objavljivanje na GitHub Pages
 
-**Cijeli paket:** raspakirajte `Kids_World_v1.0.16_GitHub_Pages.zip` u korijen repozitorija. `index.html`, `sw.js`, `art/` i `icons/` trebaju biti na istoj razini. `.nojekyll` mora ostati u korijenu.
+**Cijeli paket:** raspakirajte `Kids_World_v1.0.17_GitHub_Pages.zip` u korijen repozitorija. `index.html`, `sw.js`, `art/` i `icons/` trebaju biti na istoj razini. `.nojekyll` mora ostati u korijenu.
 
-**Nadogradnja s v1.0.15:** najprije izvezite JSON sigurnosnu kopiju. U postojeću mapu `art/` učitajte novih pet datoteka iz istoimene mape unutar ZIP-a. Zatim učitajte sve datoteke iz korijena `Kids_World_v1.0.16_GitHub_Update.zip` u korijen repozitorija. Ne mijenjajte postojeću adresu. Nakon objave primijenite nadogradnju i dubinski provjerite offline paket (178 resursa).
+**Nadogradnja s v1.0.16:** najprije izvezite JSON sigurnosnu kopiju. U postojeću mapu `art/` učitajte tri nove ilustracije iz istoimene mape unutar ZIP-a (`jump.webp`, `golf.webp`, `builder.webp`). Zatim učitajte sve datoteke iz korijena `Kids_World_v1.0.17_GitHub_Update.zip` u korijen repozitorija. Ne mijenjajte postojeću adresu. Nakon objave primijenite nadogradnju i dubinski provjerite offline paket (183 resursa).
+
+## Adventure Universe
+
+- Jump Adventure: 50 deterministički generiranih platformskih razina u pet svjetova; tri težine i tri lika. Obavezni i bonus dragulji, kontrolne točke, prepreke i neke pomične platforme. Vodoravni klizač i skok na mobitelu, tipkovnica na računalu. Rekordi po razini i težini. Nema zasebnih skrivenih soba u ovom izdanju.
+- Mini Golf World: 50 terena u pet svjetova, tri težine, odbijanje od prepreka i četiri vrste trenja podloge (trava, pijesak, led, mokro). Povlačenje prstom ili mišem, uz alternativne klizače za snagu i smjer. Pojedinačni teren, kup od pet terena i lokalno naizmjenično igranje dvoje djece na istom uređaju. Lokalni način za dvoje ne upisuje pojedinačni rekord; nije mrežna igra.
+- Builder World: izometrijska ploča 12 × 12 s tri imenovane parcele, pet tema, 18 građevnih elemenata, postupno otključavanje, brisanje, poništavanje i vraćanje, povećavanje do 200% i pomicanje povećane ploče. Slobodna gradnja automatski sprema promjene. Zasebna ploča za graditeljske misije ne prepisuje slobodne parcele.
+- Sve tri igre uključuju zasebne vodiče (četiri varijante, deset koraka), rekorde/napredak, roditeljsku statistiku, reset igre, JSON kopiju i devet novih misija. Kampanjske razine mogu se birati; beskrajna avantura koristi ponovno igranje nakon prvih 50 razina. Nedovršena partija skakanja ili golfa ne sprema se kao aktivna sesija.
+- Sve tri naslovne ilustracije nove su i lokalne; prethodne ilustracije nisu mijenjane. U ovom izdanju nema mrežnog igranja, skrivenih prostorija u Jump Adventureu ni teleportera i pokretnih prepreka u golfu.
+
+**Testiranje v1.0.17:** 150/150 kombinacija platformskih razina i težina dovršeno simulacijom upravljanja kroz kontroler; 150/150 golf kombinacija provjereno simuliranjem fizike udaraca. Chromium: prva razina, dodirne kontrole, dovršavanje golf terena, lokalni način za dvoje, ubrzana simulacija kupa od pet terena, gradnja, misija, povećavanje ploče, spremanje i reset, 4 vodiča/10 koraka, 12 kombinacija mobilnog/desktop prikaza te pokretanje 21 stare igre. Izravno učitani HTML/JS i simulirana lokalna pohrana; stvarni IndexedDB, instalacija PWA i offline rad na fizičkom uređaju nisu potvrđeni. Nije izrađen APK.
 
 ## Discovery Universe
 
