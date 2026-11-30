@@ -1,14 +1,22 @@
-# Kids World v1.0.14 — Logic Universe Plus
+# Kids World v1.0.15 — How to Play · All Games
 
 Igra sadrži 18 svjetova i radi bez korisničkog računa, Cloud Savea i vanjskih API-ja. Grafika i postojeći format profila ostaju sačuvani. Podaci se spremaju na uređaju, u pregledniku i na adresi na kojoj je igra otvorena.
 
 ## Objavljivanje na GitHub Pages
 
-**Cijeli paket:** raspakirajte `Kids_World_v1.0.14_GitHub_Pages.zip` u korijen stranice tako da `index.html`, `sw.js`, `art/` i `icons/` budu na istoj razini. Objavite cijeli sadržaj. Datoteka `.nojekyll` mora ostati u korijenu.
+**Cijeli paket:** raspakirajte `Kids_World_v1.0.15_GitHub_Pages.zip` u korijen stranice tako da `index.html`, `sw.js`, `art/` i `icons/` budu na istoj razini. Objavite cijeli sadržaj. Datoteka `.nojekyll` mora ostati u korijenu.
 
-**Mala nadogradnja s v1.0.13:** u Postavkama izvezite JSON sigurnosnu kopiju. Raspakirajte `Kids_World_v1.0.14_GitHub_Update.zip` i učitajte sve datoteke u korijen postojećeg repozitorija. Mape `art/` i `icons/` nisu mijenjane. Nakon objave otvorite igru dok je mreža dostupna i, ako je ponuđeno, primijenite nadogradnju u Postavkama. Provjerite cijeli offline paket. Nakon toga za igru nije potreban internet.
+**Mala nadogradnja s v1.0.14:** u Postavkama izvezite JSON sigurnosnu kopiju. Raspakirajte `Kids_World_v1.0.15_GitHub_Update.zip` i učitajte sve datoteke u korijen postojećeg repozitorija. Mape `art/` i `icons/` nisu mijenjane. Nakon objave otvorite igru dok je mreža dostupna i, ako je ponuđeno, primijenite nadogradnju u Postavkama. Provjerite cijeli offline paket. Nakon toga za igru nije potreban internet.
 
 Nemojte mijenjati adresu stranice ako želite da postojeći lokalni napredak ostane automatski dostupan. Ako se adresa promijeni, izvezite podatke sa stare adrese i uvezite JSON na novoj.
+
+## Novo u v1.0.15 — How to Play · All Games
+
+- Preostalih 12 igara ima interaktivne vodiče prije prvog pokretanja: ukupno 40 varijanti i 65 koraka, uključujući zasebne upute za Galaxy Explorer, Turbo Circuit, parkiranje, drift, garažu, Dino Universe, interaktivni sat, razlomke i ostale načine. Šest vodiča mozgalica ostaje nepromijenjeno.
+- Oznaka dovršenog ili preskočenog vodiča sprema se zasebno u postavke igre svakog profila. Zatvaranje vodiča križićem ne označava ga pregledanim. Za Smart Learning i beskrajnu avanturu vodič se otvara pri prvom susretu s igrom, bez prekidanja svake nove automatski odabrane vježbe. Klasični načini imaju vlastite oznake. Reset pojedine igre briše i njezine oznake vodiča.
+- Gumb Kako se igra? dostupan je pri pripremi igre, u izborniku pauze te izravno u Dino domu. Praktični primjeri rade izolirano od stvarnih igara: nema XP-a, trošenja valuta, upisivanja rekorda, promjene ljubimca ili crteža. Prikazane mini-vježbe upravljanja služe učenju smjerova i pravila, a ne simulaciji pune fizike.
+- Vodiči rade s dodirom i mišem; određene vježbe imaju i alternativne gumbe. Navigacija je stalno vidljiva u podnožju novih vodiča. Nema mrežnih zahtjeva za novi modul.
+- Testiranje: u Chromiumu je provjereno dovršavanje vodiča kroz stvarne pripreme svih 12 igara, uključujući joystick dodirom, sat dodirom, crtanje mišem, reset primjera, ponovno otvaranje i preskakanje/zatvaranje vodiča. Svih 40 varijanti i 65 koraka dodatno je provjereno programskim aktiviranjem stvarnih DOM kontrola na 320 px. Četiri prioritetna vodiča provjerena su i na 390 × 844, 844 × 390 i 1366 × 768; šest postojećih logičkih vodiča provjereno je pokretanjem i preskakanjem iz pripreme. Nije bilo JavaScript grešaka u navedenim testovima. Testno okruženje blokira localhost u Chromiumu, stoga je upotrijebljen izravno učitani HTML/JS s simuliranom lokalnom pohranom. Offline paket provjeren je usporedbom resursa i hash vrijednosti, ali nije potvrđena stvarna PWA instalacija/nadogradnja na fizičkom uređaju.
 
 ## Novo u v1.0.14 — Logic Universe Plus
 
