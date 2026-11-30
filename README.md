@@ -1,3 +1,33 @@
+# Kids World v1.0.23 — Smart Learning Universe
+
+Sve 36 igre ostaju dostupne. Smart Learning je dobrovoljan, radi lokalno i odvojeno po profilu, bez interneta, računa, AI servisa ili novih ovisnosti.
+
+## Nadogradnja s v1.0.22
+
+1. Izvezi JSON sigurnosnu kopiju napretka svih profila iz Postavki. Ne objavljuj osobnu sigurnosnu kopiju na GitHubu.
+2. Raspakiraj `Kids_World_v1.0.23_GitHub_Update.zip` i zamijeni istoimene datoteke u korijenu postojećeg repozitorija. Mape `art/`, `audio/` i `icons/` ne mijenjaju se. Nemoj brisati druge datoteke.
+3. Ako imaš stariju verziju, koristi kompletan `Kids_World_v1.0.23_GitHub_Pages.zip`. Zadrži istu adresu i putanju GitHub Pagesa radi postojeće lokalne pohrane.
+4. Primijeni nadogradnju i dubinski provjeri offline paket (267/267 resursa). Nakon toga testiraj instaliranu aplikaciju u zrakoplovnom načinu, uključujući zatvaranje i ponovno pokretanje, profile i zvuk.
+
+## Smart Learning Universe
+
+- Početna, Igre i Napredak vode u Moj plan učenja. Tri preporuke odabiru manje vježbane igre iz svake kategorije. Svih 36 igara može se pokrenuti iz plana. Odabir je dobrovoljan; nema obaveznih dnevnih zadataka.
+- 32 igre koriste prilagodljive parametre: veličina ploče, broj zadataka, brzina, broj redova ili cilj, izbor staze/lekcije/mozgalice. Postoji 78 područja ukupno (74 prilagodljiva i 4 vođena), svako s pet razina. Klasična kampanja logičkih igara poštuje postojeće zaključane razine.
+- Postojeći podaci Smart Learninga iz devet ranije podržanih igara zadržavaju se. Dvije usporedive vježbe s pokazateljem najmanje 80% povećavaju razinu; dvije ispod 55% je smanjuju, uz granice 1–5. Mjerilo ovisi o igri (prvi samostalni pokušaj, pomoć, potezi, cilj, udarci itd.). Fruit Catch i Builder World napreduju na osnovi dovršenih misija; nemaju automatsko snižavanje na temelju pogrešaka. Prekinuta igra bez valjanih podataka ne snižava razinu. Završetak arkadne igre zbog gubitka svih života ili kraja partije jest rezultat. Pokazatelj nije školska ocjena.
+- Akvarij, Magic Paint, Dino World i Comic Studio imaju vođene zadatke koje dijete samo potvrđuje. Dvije potvrde na razini vode do sljedećeg zadatka; nema postotka ili vrednovanja kreativnog rada. Potvrda je jednokratna po sesiji.
+- U postavkama Smart Learninga može se ručno prilagoditi razina područja bez brisanja rezultata. Smart Learning ne mijenja ručne postavke; uobičajeni napredak igre, nagrade i zapisi riješenih razina i dalje se evidentiraju. Postojeći model pohrane i JSON sigurnosna kopija ostaju kompatibilni.
+- Roditeljski kutak prikazuje sva područja, razine, broj vježbi i posljednji usporedivi pokazatelj po profilu. Vođeni zadaci nemaju ocjenu. Podaci Smart Learninga su ukupni, neovisno o datumskoj statistici roditeljskog kutka.
+
+## Provjera
+
+- Model: 390 kombinacija područja i razina; 74 provjere napredovanja i nedovršenog izlaska, 72 provjere automatskog snižavanja, četiri vođena područja.
+- Chromium: svih 36 igara pokrenuto iz novog plana, potvrde četiri vođena zadatka, prikaz plana na 320/390/1440 px, dva stvarno riješena detektivska slučaja i prelazak na višu razinu, ručni odabir težine, dva profila, uvoz starog Smart Learning zapisa, reset jedne igre. Nema JS iznimaka u tim testovima. Nije odigrana svaka razina svake igre.
+- Simulirani Service Worker/Cache API: 267/267, dubinska provjera, offline navigacija i MP3 rasponi; odbijene četiri neispravne nadogradnje. Stvarni instalirani PWA, IndexedDB i fizički uređaji još nisu provjereni. Test preglednika učitava stvarni HTML/CSS/JS izravno u dokument uz simuliranu lokalnu pohranu. Nije izrađen APK niti izvršena objava.
+
+---
+
+## Prethodne verzije (povijesne upute)
+
 # Kids World v1.0.22 — Quality & Performance
 
 36 igara, po 12 u svakoj kategoriji. Ova verzija optimizira postojeće igre, bez dodavanja novih i bez promjene formata lokalnih podataka.
