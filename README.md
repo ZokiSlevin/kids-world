@@ -1,3 +1,34 @@
+# Kids World v1.0.25 — Personal World
+
+Svih 36 igara, Smart Learning, Connected Universe, prethodni napredak, avatar, trgovine, ekspedicije i lokalni profili ostaju dostupni. Novi osobni svijet koristi postojeće zvjezdice i blaga, bez interneta, računa, reklama i pravog novca.
+
+## Nadogradnja s v1.0.24
+
+1. Izvezi JSON sigurnosnu kopiju napretka svih profila iz Postavki. Ne objavljuj osobnu sigurnosnu kopiju na GitHubu.
+2. Raspakiraj `Kids_World_v1.0.25_GitHub_Update.zip` i zamijeni istoimene datoteke te dodaj `personal.js` u korijen postojećeg repozitorija. Mape `art/`, `audio/` i `icons/` ne mijenjaju se. Nemoj brisati druge datoteke.
+3. Ako imaš stariju verziju, koristi kompletan `Kids_World_v1.0.25_GitHub_Pages.zip`. Zadrži istu adresu i putanju GitHub Pagesa radi postojeće lokalne pohrane.
+4. Primijeni nadogradnju i dubinski provjeri offline paket (269/269 resursa). Nakon toga testiraj instaliranu aplikaciju u zrakoplovnom načinu, uključujući zatvaranje i ponovno pokretanje, profile i zvuk.
+
+## Personal World
+
+- Na Početnoj, u Mojem svijetu, Nagradama i Mapi svjetova postoji pristup osobnom otoku. Šest kartica: Otok, Kućica, Trofeji, Suveniri, Trgovina, Avatar.
+- 15 unaprijed definiranih mjesta: šest na otoku, šest u kućici i tri postolja za blaga. Šest početnih predmeta su besplatni i već postavljeni. Odaberi mjesto, zatim predmet iz inventara; možeš premjestiti ili ukloniti predmet bez dodatnog troška. Predmet se može postaviti samo na jedno mjesto i u odgovarajuće područje. Otok ima vlastiti naziv do 24 znaka. Vrati početni raspored briše samo raspored i vraća početne predmete; inventar, tema, avatar, blaga i zvjezdice ostaju.
+- 18 dekoracija u trgovini (devet za otok i devet za kućicu, 8–24 zvjezdice). Četiri teme: Zelena livada (besplatna), Tropski zaljev (22 zvjezdice), Zlatni zalazak (26 zvjezdica), Zvjezdana noć (500 XP, bez trošenja XP-a). Kupljena tema i dekoracija ostaju u inventaru. Kupnja se izričito potvrđuje; nema dvostruke naplate, nema prodaje ni slučajnih nagrada.
+- 36 jedinstvenih suvenira, po jedan iz svake igre: otključavaju se zabilježenom odigranom igrom, dovršenom Smart Learning vježbom ili osvojenim ekspedicijskim pečatom. Besplatno se preuzimaju u kartici Suveniri. Uvažava se i prethodno zabilježeni napredak. Suveniri već preuzeti ostaju nakon pojedinačnog reseta igre; nepreuzeti suvenir ponovno zahtijeva uvjet ako se jedini dokaz napretka resetira. Za suvenire se ne dodjeljuju dodatne zvjezdice ni XP.
+- Svih 12 postojećih ekspedicijskih blaga može se pregledati u albumu i izložiti na tri postolja, bez ponovne dodjele XP-a ili zvjezdica; postojeće preuzimanje nagrada ostaje na Mapi svjetova.
+- Osam opcija avatara (uključujući Bez dodatka): kapa, mašna i cvijet besplatni; šešir na 200 XP, medalja nakon 12 preuzetih suvenira, zvjezdani ukras nakon šest ekspedicija i kruna nakon svih 12 ekspedicija. Staro lice, pozadina, okvir i ukras ostaju i mogu se uređivati u postojećem editoru avatara.
+- Podaci su dio postojećeg profila, u opcionalnom objektu `personalWorld`. Starije kopije rade bez obvezne migracije i bez promjene novčanika. Inventar i raspored ulaze u JSON kopiju. U slučaju neuspjeha lokalnog spremanja promjena i potrošene zvjezdice vraćaju se u memoriji na prethodno stanje. Roditeljski kutak prikazuje suvenire, blaga i broj uređenih mjesta za odabrani profil. Nema vremenskih rokova ili gubitka uređenja zbog neigranja.
+
+## Provjera
+
+- Model: 18 kupnji dekoracija, 36 preuzimanja suvenira, 12 ekspedicijskih blaga, premještanje i uklanjanje svih 60 početnih/kupljivih/igračkih predmeta, četiri teme, osam opcija avatara, odbijanje neispravnog mjesta, dvostrukih kupnji i nedovoljnih zvjezdica; normalizacija neispravnog stanja, JSON i odvajanje profila.
+- Chromium: svih šest kartica na 320/390/1440 px, bez vodoravnog prelijevanja dokumenta; stvarni dodir za kupnju i raspored, postojeći editor avatara, stara JSON kopija, uvoz nove kopije, reset jedne igre, dva profila, roditeljski prikaz, stvarno dovršen vođeni Dino zadatak i preuzimanje suvenira, simulirani neuspjeh spremanja i vraćanje kupnje. Regresijski pokrenuto svih 36 igara iz Connected Universea uz provjeru izlaza bez neopravdane dodjele pečata. Dodatno odigran detektivski slučaj i provjereno otključavanje priče, ekspedicijska nagrada i album. Nema JS iznimaka u tim testovima. Nisu ponovljene sve razine.
+- Simulirani Service Worker/Cache API: 269/269, dubinska provjera, offline navigacija i MP3 rasponi; odbijene četiri neispravne nadogradnje. Stvarni instalirani PWA, IndexedDB i fizički uređaji još nisu provjereni. Test preglednika učitava stvarni HTML/CSS/JS izravno u dokument uz simuliranu lokalnu pohranu. Nije izrađen APK niti izvršena objava.
+
+---
+
+## Prethodne verzije (povijesne upute)
+
 # Kids World v1.0.24 — Connected Universe
 
 Svih 36 igara, postojeći Connected World, Smart Learning, klasične kampanje, trgovine, kolekcije, profili i napredak ostaju dostupni. Novi način igranja potpuno je lokalni i dobrovoljan.
