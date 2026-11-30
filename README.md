@@ -1,4 +1,37 @@
-# Kids World v1.0.17 — Adventure Universe
+# Kids World v1.0.18 — Brain Challenge
+
+27 igara u tri kategorije. 140 novih zagonetki, potpuno lokalno igranje, bez računa, Cloud Savea, oglasa ili vanjskih API-ja. Zadržani su svi postojeći sadržaji i format lokalnog spremanja.
+
+## Nadogradnja
+
+1. Izvezite JSON sigurnosnu kopiju napretka iz Postavki prije objave.
+2. Ako je objavljena verzija v1.0.17, raspakirajte `Kids_World_v1.0.18_GitHub_Update.zip` i prenesite sve njegove datoteke u odgovarajuće mape postojećeg GitHub Pages repozitorija. Datoteke u `art/` ostaju u `art/`, a datoteka u `art/banners/` ostaje u `art/banners/`. Zamijenite istoimene datoteke; ne brišite ostale.
+3. Ako želite cijeli projekt ili imate stariju verziju, koristite `Kids_World_v1.0.18_GitHub_Pages.zip`. `index.html`, `sw.js`, `art/`, `icons/` i `.nojekyll` trebaju biti u korijenu.
+4. Zadržite istu GitHub Pages adresu da preglednik nastavi koristiti postojeću lokalnu pohranu. Nakon objave otvorite aplikaciju dok ste spojeni na internet, primijenite ponuđenu nadogradnju, provjerite oznaku v1.0.18 i u Postavkama pokrenite dubinsku provjeru offline paketa (189 resursa). Nakon uspješne provjere isključite mrežu i otvorite novu igru.
+
+## Brain Challenge
+
+- **Crystal Beam**: 40 razina, jedna do tri obojene zrake, ogledala, kristali i stijene. Dodir ili klik zakreće ogledalo; pomoć zakreće jedno ogledalo prema poznatom rješenju.
+- **Sudoku World**: 60 jedinstveno rješivih ploča, po 20 za 4 × 4, 6 × 6 i 9 × 9. Prikaz brojeva ili simbola, označavanje sukoba, bilješke, gumica i pomoć. Tipkovnica: brojevi, strelice i Backspace.
+- **Traffic Escape**: 40 prometnih ploča 6 × 6, s optimalnim brojem kliznih poteza od 2 do 19. Odabir vozila i odredišta, povlačenje ili strelice. Pomoć predlaže sljedeći potez, ako postoji pronađeno rješenje iz trenutačnog stanja.
+- Dva interaktivna koraka vodiča za svaku igru, odabir razine, nastavak avanture, poništavanje poteza unutar sesije, vraćanje na početak. Napredak i nedovršeno stanje spremaju se po profilu nakon svakog poteza. Vodiči su bez bodova.
+- Devet novih nagradnih misija, posebne Brain medalje i medalja za 27 svjetova; roditeljska statistika i pojedinačni reset prošireni su novim igrama. Postojeće nagrade ostaju.
+- Offline manifest ažuriran je na 189 resursa. Sačuvan je izvorni Unicode naziv slike akvarija `art/banners/aquarium-Noć.webp`; manifest i ZIP koriste isti naziv.
+
+## Provjera v1.0.18
+
+- Svih 40 Crystal Beam razina provjereno je tragom svjetlosne zrake; početna stanja nisu već riješena.
+- Svih 60 Sudoku ploča provjereno je neovisnim brojanjem rješenja; svaka ima točno jedno rješenje.
+- Svih 40 Traffic Escape ploča riješeno je pretragom legalnih poteza; postignuti su deklarirani optimalni brojevi poteza.
+- Chromium, izravno učitani HTML/JS: pokretanje 27 igara (24 stare provjerene do postavki/vodiča), prve razine novih igara, pomoć, bilješke, poništavanje, nastavak nakon simuliranog ponovnog učitavanja, roditeljska statistika, nagrade, pojedinačni reset, kompatibilnost primjera starih podataka i mobilni/desktop prikaz. Nije bilo JavaScript pogrešaka u provedenim testovima. Nije provedeno potpuno ponovno funkcionalno testiranje svih starih igara.
+- Lokalni HTTP i file URL blokirani su u testnom pregledniku. Stvarna PWA instalacija, IndexedDB i offline navigacija na uređaju nisu potvrđeni. Provjera resursa i simulacija Cache API-ja služe za provjeru koda offline paketa; dubinsku provjeru treba izvršiti nakon objave na GitHub Pages.
+- Nije izrađen APK; nije izvršena objava na GitHubu.
+
+---
+
+## Povijest verzija
+
+### Kids World v1.0.17 — Adventure Universe
 
 24 igre u tri kategorije. Potpuno lokalno igranje, bez računa, Cloud Savea ili vanjskih API-ja. Sačuvani su postojeći podaci i ilustracije.
 

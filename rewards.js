@@ -20,6 +20,7 @@
  ['racing','🏁','Trkaća legenda','bodova u novoj utrci / avanturi',[30,100,250],raceBest],
  ['fruit','🍓','Vesela berba','završenih voćnih misija',[1,5,20],p=>wins(p,'fruit')],
  ['dino','🦕','Dino obitelj','izlegnutih prijatelja',[2,6,11],pets],
+ ...window.KWBrain.catalog.map(g=>[g.id,g.emoji,g.name,'riješenih različitih razina',[1,10,window.KWBrain.counts[g.id]],p=>window.KWBrain.progress(p,g.id)]),
  ...window.KWAdventurePlus.catalog.map(g=>[g.id,g.emoji,g.name,g.id==='builder'?'dovršenih graditeljskih izazova':'dovršenih različitih razina',[1,5,20],p=>g.id==='builder'?wins(p,g.id):Object.keys(p.adventurePlus?.[g.id]?.courses||{}).length]),
  ...window.KWDiscoveryPlus.catalog.map(g=>[g.id,g.emoji,g.name,'dovršenih vježbi',[1,5,20],p=>wins(p,g.id)]),
  ...window.KWLogic.catalog.map(g=>[g.id,g.emoji,g.name,g.id==='blocks'?'različitih dovršenih misija':'riješenih različitih razina',g.id==='blocks'?[1,2,4]:[1,10,30],p=>window.KWLogic.solvedCount(p,g.id)])
