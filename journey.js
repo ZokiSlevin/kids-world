@@ -20,6 +20,7 @@ case 'fruit':Object.assign(o,{mode:'mission',difficulty:d,world:v,missionCount:M
 case 'puzzle':{const size=n<3?3:n<7?4:n<14?5:6;Object.assign(o,{picture:v,size:String(size)});title='Sastavi novu sliku';label=`Složi svih ${size*size} dijelova`;break;}
 case 'math':Object.assign(o,{operation:n<4?choose(['add','sub','mix'],n):choose(themes.math,n),range:range(n),route:choose(['classic','island','space'],n),perPlace:Math.min(6,3+Math.floor(step/6))});title='Nova matematička pustolovina';label=`Riješi ${3*o.perPlace} zadataka kroz tri postaje`;break;
 case 'dino':Object.assign(o,{species:v,habitat:choose(['forest','volcano','night','ice','jungle'],n),careCount:Math.min(6,2+Math.floor(step/5))});title='Briga o dino prijatelju';label=`Izvrši ${3*o.careCount} aktivnosti`;break;
+case 'english':case 'science':case 'nature':{const v=window.KWKnowledge.journey(id,n);Object.assign(o,v.opts);title=v.title;label=v.label;break;}
 case 'crystal':case 'sudoku':case 'traffic':{const v=window.KWBrain.journey(id,n);Object.assign(o,v.opts);title=v.title;label=v.label;break;}
 case 'jump':case 'golf':case 'builder':{const v=window.KWAdventurePlus.journey(id,n);Object.assign(o,v.opts);title=v.title;label=v.label;break;}
 case 'words':case 'world':case 'code':{const D=window.KWDiscoveryPlus,c=D.adventure(id,n);Object.assign(o,{discoverySkill:c.skill,discoveryLevel:String(c.level),discoveryCount:String(c.count)});title=D.skills[id][c.skill];label=`${id==='code'?'Dovrši':'Riješi'} ${c.count} ${id==='code'?'misija':'zadataka'} · težina ${c.level}/5`;break;}

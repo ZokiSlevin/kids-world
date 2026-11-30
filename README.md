@@ -1,4 +1,34 @@
-# Kids World v1.0.18 — Brain Challenge
+# Kids World v1.0.19 — Knowledge Universe
+
+30 igara u tri kategorije: 12 u Uči i istražuj, 9 u Zabava i kreativnost, 9 u Mozgalice i logika. 36 novih tematskih lekcija s ukupno 180 aktivnosti. Aplikacija je i dalje lokalna, bez računa, Cloud Savea, oglasa ili vanjskih API-ja.
+
+## Nadogradnja s v1.0.18
+
+1. Izvezite JSON sigurnosnu kopiju napretka iz Postavki.
+2. Raspakirajte `Kids_World_v1.0.19_GitHub_Update.zip`. U postojeću mapu `art/` prenesite tri nove naslovne ilustracije, a novu mapu `audio/` sa svih 60 MP3 zapisa prenesite u korijen repozitorija. Sve ostale datoteke iz korijena ZIP-a učitajte u korijen repozitorija i zamijenite istoimene datoteke. Nemojte brisati druge datoteke.
+3. Ako imate stariju verziju ili želite cijeli projekt, raspakirajte `Kids_World_v1.0.19_GitHub_Pages.zip` u korijen. `index.html`, `sw.js`, `art/`, `audio/`, `icons/` i `.nojekyll` trebaju ostati na istoj razini.
+4. Zadržite istu GitHub Pages adresu radi lokalnih podataka. Primijenite ponuđenu nadogradnju dok ste spojeni na internet. U Postavkama pokrenite dubinsku provjeru offline paketa (255 resursa). Nakon uspješne provjere isključite mrežu i pokrenite sve tri nove igre, uključujući zvučnik u English Questu.
+
+## Knowledge Universe
+
+- **English Quest**: 12 lekcija po pet zadataka, 40 riječi i 20 fraza/rečenica; prijevod HR–EN, EN–HR, slaganje slova i rečenica, rječnik svake lekcije te 60 lokalnih MP3 zapisa sintetiziranog britanskog engleskog izgovora (eSpeak). Audio se aktivira dodirom/klikom. Uključuje mogućnost proučavanja pojmova. Nema prepoznavanja govora ni ocjenjivanja izgovora.
+- **Science Lab**: 12 laboratorija po pet izazova; plivanje/tonjenje, ravnoteža, sjene, magneti, voda i temperatura, boje svjetlosti, rampe, zvuk, strujni krug, biljke, trenje i provođenje topline. Odabir predviđanja, prikaz virtualnog rezultata i objašnjenje. Prikazi su pojednostavljeni i nisu slobodne fizikalne simulacije niti upute za izvođenje pokusa uživo.
+- **Nature Explorer**: 12 ekspedicija po pet aktivnosti: šuma, more, livada, polarni krajevi, pustinja, slatka voda, planine, tropi, skupine životinja, životni ciklusi, hranidbeni lanci i zaštita prirode. 60 jedinstvenih kartica osobnog dnevnika; kartice se otključavaju točnim odgovorima.
+- Tri interaktivna vodiča (šest koraka), pomoć, ponavljanje, odabir teme, beskrajna avantura (ponavlja tematske lekcije nakon 12.), automatsko lokalno spremanje nakon odabira/poteza, osobni rekordi, 9 novih nagradnih misija i 4 medalje. Pojedinačni reset, roditeljska statistika i JSON kopije obuhvaćaju nove igre; prethodni podaci i nagrade ostaju kompatibilni.
+- Offline paket sadrži 255 resursa, uključujući 60 MP3 datoteka. Dodana je obrada zahtjeva za raspon bajtova u predmemoriranim MP3 datotekama za mobilne medijske reproduktore. Ilustracije naslovnica izrađene su za Kids World; sličice unutar zadataka koriste lokalne sistemske emoji glifove.
+
+## Provjera v1.0.19
+
+- 180/180 aktivnosti: programska provjera odgovora, redoslijeda, spremanja, 60 laboratorijskih modela, 60 audio datoteka i 60 jedinstvenih kartica prirode.
+- Chromium s izravno učitanim HTML/JS: 30 igara registrirano, otvaranje priprema svih 27 ranijih igara; dovršavanje engleskih lekcija i rečenica, pogrešan odgovor i nastavak, demonstracije svih 12 tipova Science Laba, Nature Explorer dnevnik i životni ciklusi, uvoz JSON kopije, napredak beskrajne avanture, roditeljska statistika, nagrade, pojedinačni reset, mobilni i desktop prikaz. Nema JavaScript pogrešaka u provedenim testovima. Nije izvršena potpuna regresija svih starih igara.
+- Svih 60 MP3 zapisa dekodirano je u Chromium AudioContextu iz stvarnih datoteka dostavljenih kao data URL u testu. Simulirani Cache API: dubinska provjera 255/255, offline navigacija i MP3 rasponi bajtova. Lokalna/testna HTTP navigacija blokirana je u pregledniku ovog okruženja; stvarna instalacija PWA, IndexedDB i offline igranje na fizičkom uređaju ostaju za provjeru nakon objave.
+- Nije izrađen APK niti je izvršena objava na GitHubu.
+
+---
+
+## Prethodne verzije (povijesne upute)
+
+### Kids World v1.0.18 — Brain Challenge
 
 27 igara u tri kategorije. 140 novih zagonetki, potpuno lokalno igranje, bez računa, Cloud Savea, oglasa ili vanjskih API-ja. Zadržani su svi postojeći sadržaji i format lokalnog spremanja.
 
