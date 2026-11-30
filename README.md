@@ -171,3 +171,14 @@ Ovaj ZIP **nije APK**. U budućem Android projektu treba:
 4. Testirati instalaciju bez interneta, pauzu/nastavak svih 18 igara, očuvanje podataka nakon nadogradnje, izvoz i uvoz JSON-a, različite veličine zaslona te ponašanje WebView predmemorije i lokalne pohrane na stvarnim Android uređajima.
 
 Provjera u ovom izdanju obavljena je u pregledniku na računalu s različitim veličinama prozora i orijentacijama. Stvarni Android APK i test na fizičkom telefonu nisu izrađeni. Sljedeća planirana etapa prije APK-a je zaseban Final Release Candidate.
+
+
+## v1.0.20 – Creative Universe
+
+- 33 igre (12 Uči i istražuj, 12 Zabava i kreativnost, 9 Mozgalice i logika).
+- Little Chef: 24 virtualna recepta s po 3 izazova (namirnice, redoslijed, posuda); kartica recepta i pomoć. Nije vodič za stvarno kuhanje.
+- Train World: 30 zajamčeno rješivih ruta, mreže 5×5, 6×6, 7×7, 1–3 postaje, ograničen broj tračnica, prepreke, poništavanje i pomoć, animacija vožnje nakon uspješne izgradnje.
+- Comic Studio: 12 tematskih stripova + 3 slobodna albuma, 2–6 kadrova (3–6 tematski), 8 pozadina, 9 likova, 5 raspoloženja/poza, 10 rekvizita, dijalog/misao/pripovijedanje, lokalna galerija, PNG izvoz.
+- Tri interaktivna vodiča, beskrajne avanture (ponavljanje tematskih sadržaja), 9 nagradnih misija i 5 medalja.
+- Sprema nedovršene recepte, rute i stripove po profilu, kompatibilno s JSON sigurnosnim kopijama i resetom pojedine igre. Nema novih računa ni vanjskih ovisnosti.
+- Nadogradnja iz v1.0.19: izvezi JSON kopiju, učitaj nove WebP ilustracije u `art/`, ostale datoteke u korijen postojećeg repozitorija. Nemoj brisati audio/ ni postojeće resurse. Potvrdi nadogradnju te provjeri integritet offline paketa (261 resurs).
