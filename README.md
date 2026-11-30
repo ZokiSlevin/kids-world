@@ -1,3 +1,28 @@
+# Kids World v1.0.26 — Family Edition
+
+Zadržano je svih 36 igara, postojeći profili, Smart Learning, Connected Universe, Personal World, zvjezdice i lokalni napredak. Family Edition uvodi prošireni Roditeljski kutak, dobrovoljni tjedni plan i 12 obiteljskih aktivnosti bez ekrana. Nema računa, oblaka, oglasa ili obveznog vremena igranja.
+
+## Nadogradnja s v1.0.25
+
+1. Izvezi JSON sigurnosnu kopiju napretka svih profila iz Postavki. Ne objavljuj osobne podatke na GitHubu.
+2. Raspakiraj `Kids_World_v1.0.26_GitHub_Update.zip` u postojeći repozitorij: zamijeni istoimene datoteke i dodaj novu `family-edition.js`. Ne briši mape `art/`, `audio/` i `icons/`.
+3. Ako imaš stariju verziju, koristi kompletan `Kids_World_v1.0.26_GitHub_Pages.zip`. Zadrži istu adresu GitHub Pagesa i putanju radi postojeće lokalne pohrane.
+4. Primijeni nadogradnju i dubinski provjeri offline paket (270/270 resursa). Nakon toga provjeri instaliranu aplikaciju u zrakoplovnom načinu, uključujući zatvaranje i ponovno pokretanje, profile i zvuk.
+
+## Obitelj i učenje
+
+- **Pregled:** odaberi profil i razdoblje od posljednjih 7 ili 30 dana, odnosno ukupno. Prikazuju se aktivno vrijeme, aktivni dani s datiranim zapisima, broj istraženih igara, dovršene partije, raspodjela po kategorijama i usporedba s prethodnim jednakim razdobljem. Prijedlozi daju prednost igrama koje su manje korištene u zadnjih 30 dana; nisu procjena znanja. Stari rezultati bez datuma nisu naknadno raspoređeni po danima.
+- **Izvještaj:** lokalni HTML za odabrani profil i razdoblje možeš otvoriti u pregledniku, ispisati ili spremiti kao PDF opcijom ispisa. Postojeći CSV izvoz ostaje dostupan. Izvještaji nisu školske ocjene niti usporedba djece.
+- **Tjedni plan:** odaberi 3, 5 ili 7 različitih igara, usmjerenje i prijedlog, a svaku igru možeš zamijeniti. Plan je za kalendarski tjedan od ponedjeljka do nedjelje. Zadatak se priznaje jednom za odabranu igru nakon valjane Smart Learning vježbe ili potvrđenog vođenog kreativnog zadatka, ne samim pokretanjem. Uređivanje plana zadržava već zabilježene aktivnosti tog tjedna. Novi tjedan počinje bez obveznog plana. Prikazuje se do 12 prethodnih tjedana, a u pohrani se čuva do 104 tjedna.
+- **Obiteljski izazovi:** 12 aktivnosti izvan ekrana. Odrasla osoba može potvrditi sudjelovanje jednog ili više lokalnih profila i po potrebi poništiti potvrdu za odabrani profil. Potvrde su jednokratne po aktivnosti i profilu, bez XP-a, zvjezdica, rokova ili rangiranja.
+- **Moj tjedni plan:** djetetu dostupan s početne stranice, Mojeg svijeta i Smart Learninga. Može pokrenuti planiranu vježbu vlastitim tempom ili nastaviti slobodno igranje.
+
+Novi podatci spremljeni su u opcionalni objekt `familyPlus` postojećeg profila, bez promjene ključa pohrane. Ulaze u JSON sigurnosnu kopiju. Reset pojedine igre ne briše potvrđene aktivnosti tjednog plana ni obiteljske potvrde. Roditeljski kutak nije zaključan PIN-om; nije sustav roditeljske kontrole uređaja.
+
+---
+
+## Prethodne verzije
+
 # Kids World v1.0.25 — Personal World
 
 Svih 36 igara, Smart Learning, Connected Universe, prethodni napredak, avatar, trgovine, ekspedicije i lokalni profili ostaju dostupni. Novi osobni svijet koristi postojeće zvjezdice i blaga, bez interneta, računa, reklama i pravog novca.
