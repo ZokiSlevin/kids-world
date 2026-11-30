@@ -1,14 +1,24 @@
-# Kids World v1.0.13 — Logic Universe
+# Kids World v1.0.14 — Logic Universe Plus
 
 Igra sadrži 18 svjetova i radi bez korisničkog računa, Cloud Savea i vanjskih API-ja. Grafika i postojeći format profila ostaju sačuvani. Podaci se spremaju na uređaju, u pregledniku i na adresi na kojoj je igra otvorena.
 
 ## Objavljivanje na GitHub Pages
 
-**Cijeli paket:** raspakirajte `Kids_World_v1.0.13_GitHub_Pages.zip` u korijen stranice tako da `index.html`, `sw.js`, `art/` i `icons/` budu na istoj razini. Objavite cijeli sadržaj. Datoteka `.nojekyll` mora ostati u korijenu.
+**Cijeli paket:** raspakirajte `Kids_World_v1.0.14_GitHub_Pages.zip` u korijen stranice tako da `index.html`, `sw.js`, `art/` i `icons/` budu na istoj razini. Objavite cijeli sadržaj. Datoteka `.nojekyll` mora ostati u korijenu.
 
-**Mala nadogradnja s v1.0.12:** prije zamjene preporučuje se u Postavkama igre izvesti JSON kopiju. Raspakirajte `Kids_World_v1.0.13_GitHub_Update.zip` preko postojećih datoteka v1.0.12, zadržavajući strukturu mapa. Ovaj ZIP sadrži samo nove i promijenjene datoteke. Objavite rezultat, otvorite igru jednom dok je mreža dostupna i, ako je ponuđeno, u Postavkama primijenite nadogradnju.
+**Mala nadogradnja s v1.0.13:** u Postavkama izvezite JSON sigurnosnu kopiju. Raspakirajte `Kids_World_v1.0.14_GitHub_Update.zip` i učitajte sve datoteke u korijen postojećeg repozitorija. Mape `art/` i `icons/` nisu mijenjane. Nakon objave otvorite igru dok je mreža dostupna i, ako je ponuđeno, primijenite nadogradnju u Postavkama. Provjerite cijeli offline paket. Nakon toga za igru nije potreban internet.
 
 Nemojte mijenjati adresu stranice ako želite da postojeći lokalni napredak ostane automatski dostupan. Ako se adresa promijeni, izvezite podatke sa stare adrese i uvezite JSON na novoj.
+
+## Novo u v1.0.14 — Logic Universe Plus
+
+- Svih šest logičkih igara ima kratki vodič prije prvog pokretanja igre na pojedinom profilu. Vodiči imaju 1–3 koraka, uključujući praktične primjere. Pokreću se i za stare profile koji još nisu vidjeli novi vodič. Mogu se preskočiti i ponovno otvoriti iz pripreme igre (Kako se igra?). Vježbe ne mijenjaju XP, zvjezdice, rekorde ni kampanju. Reset pojedine igre briše i oznaku o pregledanom vodiču.
+- Robotova radionica: na uređajima s primarnim dodirnim pokazivačem bez hovera skrivene su strelice. Klizanje i dodir susjednog polja ostaju; na računalu i dalje rade strelice i tipkovnica.
+- Skrivena slika: vodič s tri praktična koraka, jasnije odvojeni brojevi skupina, oznake trenutačnog retka i stupca, podudaranje tragova (zeleno), brojač podudarnih redaka/stupaca, alat Obriši i dodatna pomoć unutar igre. Zeleno označava podudaranje pojedinačnih tragova s trenutnim obojenim poljima, ne jamstvo da je cijela slika ispravna.
+- Zvjezdani prekidači: praktični primjeri dodira sredine i kuta, prikaz križa, obrubi zvijezda promijenjenih u zadnjem potezu te brojač upaljenih zvijezda. Zaključane zvijezde objašnjene su u vodiču i označene kad ih razina sadrži.
+- Sve postojeće razine, nagrade, rekordi, logika generiranja i ilustracije zadržane su. Vodiči rade lokalno i ne zahtijevaju internet, račun ili vanjske usluge.
+
+**Testiranje v1.0.14:** 91 ciljana provjera u Chromiumu, uključujući dovršavanje svih šest vodiča, preskakanje i ponovno otvaranje, pohranu oznake vodiča, pokretanje novih igara, prvi završetak Skrivenih slika i Zvjezdanih prekidača, dodirno kretanje robota i desktop strelice, širine 320/390/844/1366 px, bez JavaScript grešaka u tim provjerama. Korišten je izravno učitani HTML/JS i simulirana pohrana jer Chromium ovdje blokira navigaciju na localhost. Stvarna PWA instalacija/nadogradnja i rad bez mreže na fizičkom uređaju nisu provjereni. Model svih 150 kampanjskih razina nepromijenjen je u odnosu na prethodnu verziju.
 
 ## Logic Universe — Mozgalice i logika
 
@@ -23,7 +33,7 @@ Treća sekcija donosi šest igara. Svih pet mirnih igara imaju 30 unaprijed dete
 
 Dovršene razine, rekordi i misije spremaju se po profilu u postojeći JSON zapis. Trenutačna nezavršena partija nije trajno spremljena. Reset u Postavkama briše napredak samo odabrane igre, a gumb Ispočetka u igri vraća samo trenutačni pokušaj. Stare nagrade zadržavaju ranije uvjete; za novu sekciju dodano je 18 zasebnih misija i dodatne medalje. Ni jedna nova igra ne koristi mrežni servis.
 
-Za nadogradnju preko GitHub web-sučelja najprije učitajte šest novih WEBP ilustracija u postojeću mapu `art/`, a zatim ostale datoteke iz malog ZIP-a u korijen repozitorija. Time se sprječava objava novog service workera prije nego što su nove ilustracije dostupne.
+Ako nadograđujete verziju stariju od v1.0.13, upotrijebite kompletni paket jer je v1.0.13 uvela šest novih WEBP ilustracija. Za nadogradnju s v1.0.13 te ilustracije nije potrebno ponovno učitavati.
 
 ## Provjere v1.0.13
 
