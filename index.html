@@ -11,70 +11,75 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=1.0.26">
-  <title>Kids World v1.0.26 | Uči, igraj se i istražuj</title>
+  <link rel="stylesheet" href="style.css?v=1.0.26.1">
+  <title>Kids World v1.0.26.1 | Uči, igraj se i istražuj</title>
 </head>
 <body>
   <div id="app" class="app-shell">
     <aside class="sidebar">
       <button class="brand" data-nav="home" aria-label="Kids World početna"><span class="brand-mark">✦</span><span>KIDS<span class="brand-accent">WORLD</span><small>MALI SVIJET VELIKIH IDEJA</small></span></button>
-      <nav class="nav" aria-label="Glavni izbornik">
-        <button data-nav="home" class="nav-btn active"><span>⌂</span>Početna</button>
-        <button data-nav="games" class="nav-btn"><span>✧</span>Igre</button>
-        <button data-nav="connected" class="nav-btn"><span>✦</span>Moj svijet</button>
-        <button data-nav="rewards" class="nav-btn"><span>★</span>Nagrade</button>
-        <button data-nav="progress" class="nav-btn"><span>▥</span>Napredak</button>
-        <button data-nav="parents" class="nav-btn"><span>&#9678;</span>Roditeljski kutak</button>
-        <button data-nav="settings" class="nav-btn"><span>⚙</span>Postavke</button>
-      </nav>
-      <div class="side-bottom"><div class="offline"><i></i> Lokalno spremanje</div><span>Kids World · v1.0.26</span></div>
+      <nav class="nav kw-section-nav" aria-label="Glavni izbornik">
+<div class="nav-group"><button type="button" data-nav="home" class="nav-btn active"><span class="nav-symbol" aria-hidden="true">⌂</span><span class="nav-label">Početna</span></button><button type="button" data-nav="games" class="nav-btn"><span class="nav-symbol" aria-hidden="true">✧</span><span class="nav-label">Igre</span></button></div>
+<div class="nav-group"><div class="nav-group-title">TVOJ SVIJET</div><button type="button" data-nav="connected" class="nav-btn"><span class="nav-symbol" aria-hidden="true">✦</span><span class="nav-label">Moj svijet</span></button><button type="button" data-nav="personal" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🏝️</span><span class="nav-label">Moj otok</span></button><button type="button" data-nav="expeditions" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🧭</span><span class="nav-label">Mapa svjetova</span></button><button type="button" data-nav="smart" class="nav-btn"><span class="nav-symbol" aria-hidden="true">✦</span><span class="nav-label">Moj plan učenja</span></button><button type="button" data-nav="family" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🤝</span><span class="nav-label">Moj tjedni plan</span></button></div>
+<div class="nav-group"><div class="nav-group-title">NAGRADE I NAPREDAK</div><button type="button" data-nav="missions" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🎁</span><span class="nav-label">Posebne misije</span><span class="nav-count" data-nav-count="missions" hidden></span></button><button type="button" data-nav="rewards" class="nav-btn"><span class="nav-symbol" aria-hidden="true">★</span><span class="nav-label">Nagrade</span></button><button type="button" data-nav="progress" class="nav-btn"><span class="nav-symbol" aria-hidden="true">▥</span><span class="nav-label">Napredak</span></button></div>
+<div class="nav-group"><div class="nav-group-title">OBITELJ I POSTAVKE</div><button type="button" data-nav="parents" class="nav-btn"><span class="nav-symbol" aria-hidden="true">◎</span><span class="nav-label">Roditeljski kutak</span></button><button type="button" data-nav="settings" class="nav-btn"><span class="nav-symbol" aria-hidden="true">⚙</span><span class="nav-label">Postavke</span></button></div>
+</nav>
+      <div class="side-bottom"><div class="offline"><i></i> Lokalno spremanje</div><span>Kids World · v1.0.26.1</span></div>
     </aside>
     <main class="main">
-      <header class="topbar"><div><span class="mobile-logo">✦ KIDS<span class="brand-accent">WORLD</span></span><div class="eyebrow" id="sectionLabel">TVOJ SVIJET IGRE</div></div><div class="top-actions"><span class="build-label" title="Mobile Edition">v1.0.26</span><button id="screenMode" class="screen-mode" type="button" aria-label="Cijeli zaslon" title="Cijeli zaslon" aria-pressed="false">⛶</button><span class="star-pill" title="Zvjezdice">★ <b id="starTotal">0</b></span><button id="profileButton" class="profile-button" aria-label="Promijeni profil"><span id="profileAvatar">🦊</span><span id="profileName">Igrač</span><span class="chevron">⌄</span></button></div></header>
+      <header class="topbar"><div><span class="mobile-logo">✦ KIDS<span class="brand-accent">WORLD</span></span><div class="eyebrow" id="sectionLabel">TVOJ SVIJET IGRE</div></div><div class="top-actions"><span class="build-label" title="Mobile Edition">v1.0.26.1</span><button id="screenMode" class="screen-mode" type="button" aria-label="Cijeli zaslon" title="Cijeli zaslon" aria-pressed="false">⛶</button><span class="star-pill" title="Zvjezdice">★ <b id="starTotal">0</b></span><button id="profileButton" class="profile-button" aria-label="Promijeni profil"><span id="profileAvatar">🦊</span><span id="profileName">Igrač</span><span class="chevron">⌄</span></button></div></header>
       <section id="view" class="view" aria-live="polite"></section>
     </main>
-    <nav class="bottom-nav" aria-label="Mobilni izbornik"><button data-nav="home" class="active"><span>⌂</span>Početna</button><button data-nav="games"><span>✧</span>Igre</button><button data-nav="rewards"><span>★</span>Nagrade</button><button data-nav="progress"><span>▥</span>Napredak</button><button data-nav="settings"><span>⚙</span>Postavke</button></nav>
+    <nav class="bottom-nav" aria-label="Mobilni izbornik"><button data-nav="home" class="active"><span>⌂</span>Početna</button><button data-nav="games"><span>✧</span>Igre</button><button data-nav="rewards"><span>★</span>Nagrade</button><button data-nav="progress"><span>▥</span>Napredak</button><button type="button" id="moreToggle" aria-controls="mobileMore" aria-expanded="false" aria-haspopup="dialog"><span aria-hidden="true">☰</span>Više</button></nav>
   </div>
+  <dialog id="mobileMore" class="kw-more-sheet" aria-labelledby="moreTitle">
+    <div class="kw-more-inner">
+      <div class="kw-more-header"><div><small>✦ KIDS WORLD</small><h2 id="moreTitle">Više</h2></div><button type="button" id="moreClose" aria-label="Zatvori izbornik" autofocus>×</button></div>
+      <nav class="nav kw-section-nav" aria-label="Dodatni mobilni izbornik"><div class="nav-group"><div class="nav-group-title">TVOJ SVIJET</div><button type="button" data-nav="connected" class="nav-btn"><span class="nav-symbol" aria-hidden="true">✦</span><span class="nav-label">Moj svijet</span></button><button type="button" data-nav="personal" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🏝️</span><span class="nav-label">Moj otok</span></button><button type="button" data-nav="expeditions" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🧭</span><span class="nav-label">Mapa svjetova</span></button><button type="button" data-nav="smart" class="nav-btn"><span class="nav-symbol" aria-hidden="true">✦</span><span class="nav-label">Moj plan učenja</span></button><button type="button" data-nav="family" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🤝</span><span class="nav-label">Moj tjedni plan</span></button></div>
+<div class="nav-group"><div class="nav-group-title">NAGRADE I NAPREDAK</div><button type="button" data-nav="missions" class="nav-btn"><span class="nav-symbol" aria-hidden="true">🎁</span><span class="nav-label">Posebne misije</span><span class="nav-count" data-nav-count="missions" hidden></span></button></div>
+<div class="nav-group"><div class="nav-group-title">OBITELJ I POSTAVKE</div><button type="button" data-nav="parents" class="nav-btn"><span class="nav-symbol" aria-hidden="true">◎</span><span class="nav-label">Roditeljski kutak</span></button><button type="button" data-nav="settings" class="nav-btn"><span class="nav-symbol" aria-hidden="true">⚙</span><span class="nav-label">Postavke</span></button></div></nav>
+    </div>
+  </dialog>
   <dialog id="modal" class="modal"><div id="modalBody"></div></dialog>
   <div id="toast" class="toast" role="status"></div>
-  <script src="mobile.js?v=1.0.26" defer></script>
-  <script src="discovery-plus-model.js?v=1.0.26" defer></script>
-  <script src="discovery-map.js?v=1.0.26" defer></script>
-  <script src="adventure-plus-model.js?v=1.0.26" defer></script>
-  <script src="brain-puzzles.js?v=1.0.26" defer></script>
-  <script src="brain-model.js?v=1.0.26" defer></script>
-  <script src="knowledge-content.js?v=1.0.26" defer></script>
-  <script src="knowledge-model.js?v=1.0.26" defer></script>
-  <script src="creative-content.js?v=1.0.26" defer></script>
-  <script src="creative-model.js?v=1.0.26" defer></script>
-  <script src="master-content.js?v=1.0.26" defer></script>
-  <script src="master-model.js?v=1.0.26" defer></script>
-  <script src="journey.js?v=1.0.26" defer></script>
-  <script src="logic-model.js?v=1.0.26" defer></script>
-  <script src="rewards.js?v=1.0.26" defer></script>
-  <script src="family.js?v=1.0.26" defer></script>
-  <script src="previews.js?v=1.0.26" defer></script>
-  <script src="smart.js?v=1.0.26" defer></script>
-  <script src="expeditions.js?v=1.0.26" defer></script>
-  <script src="personal.js?v=1.0.26" defer></script>
-  <script src="family-edition.js?v=1.0.26" defer></script>
-  <script src="app.js?v=1.0.26" defer></script>
-  <script src="games.js?v=1.0.26" defer></script>
-  <script src="adventure.js?v=1.0.26" defer></script>
-  <script src="discovery.js?v=1.0.26" defer></script>
-  <script src="playground.js?v=1.0.26" defer></script>
-  <script src="universe.js?v=1.0.26" defer></script>
-  <script src="dino-life.js?v=1.0.26" defer></script>
-  <script src="learning.js?v=1.0.26" defer></script>
-  <script src="fun.js?v=1.0.26" defer></script>
-  <script src="connected.js?v=1.0.26" defer></script>
-  <script src="logic.js?v=1.0.26" defer></script>
-  <script src="discovery-plus.js?v=1.0.26" defer></script>
-  <script src="adventure-plus.js?v=1.0.26" defer></script>
-  <script src="brain.js?v=1.0.26" defer></script>
-  <script src="knowledge.js?v=1.0.26" defer></script>
-  <script src="creative.js?v=1.0.26" defer></script>
-  <script src="master.js?v=1.0.26" defer></script>
-  <script src="tutorials.js?v=1.0.26" defer></script>
+  <script src="mobile.js?v=1.0.26.1" defer></script>
+  <script src="discovery-plus-model.js?v=1.0.26.1" defer></script>
+  <script src="discovery-map.js?v=1.0.26.1" defer></script>
+  <script src="adventure-plus-model.js?v=1.0.26.1" defer></script>
+  <script src="brain-puzzles.js?v=1.0.26.1" defer></script>
+  <script src="brain-model.js?v=1.0.26.1" defer></script>
+  <script src="knowledge-content.js?v=1.0.26.1" defer></script>
+  <script src="knowledge-model.js?v=1.0.26.1" defer></script>
+  <script src="creative-content.js?v=1.0.26.1" defer></script>
+  <script src="creative-model.js?v=1.0.26.1" defer></script>
+  <script src="master-content.js?v=1.0.26.1" defer></script>
+  <script src="master-model.js?v=1.0.26.1" defer></script>
+  <script src="journey.js?v=1.0.26.1" defer></script>
+  <script src="logic-model.js?v=1.0.26.1" defer></script>
+  <script src="rewards.js?v=1.0.26.1" defer></script>
+  <script src="family.js?v=1.0.26.1" defer></script>
+  <script src="previews.js?v=1.0.26.1" defer></script>
+  <script src="smart.js?v=1.0.26.1" defer></script>
+  <script src="expeditions.js?v=1.0.26.1" defer></script>
+  <script src="personal.js?v=1.0.26.1" defer></script>
+  <script src="family-edition.js?v=1.0.26.1" defer></script>
+  <script src="app.js?v=1.0.26.1" defer></script>
+  <script src="games.js?v=1.0.26.1" defer></script>
+  <script src="adventure.js?v=1.0.26.1" defer></script>
+  <script src="discovery.js?v=1.0.26.1" defer></script>
+  <script src="playground.js?v=1.0.26.1" defer></script>
+  <script src="universe.js?v=1.0.26.1" defer></script>
+  <script src="dino-life.js?v=1.0.26.1" defer></script>
+  <script src="learning.js?v=1.0.26.1" defer></script>
+  <script src="fun.js?v=1.0.26.1" defer></script>
+  <script src="connected.js?v=1.0.26.1" defer></script>
+  <script src="logic.js?v=1.0.26.1" defer></script>
+  <script src="discovery-plus.js?v=1.0.26.1" defer></script>
+  <script src="adventure-plus.js?v=1.0.26.1" defer></script>
+  <script src="brain.js?v=1.0.26.1" defer></script>
+  <script src="knowledge.js?v=1.0.26.1" defer></script>
+  <script src="creative.js?v=1.0.26.1" defer></script>
+  <script src="master.js?v=1.0.26.1" defer></script>
+  <script src="tutorials.js?v=1.0.26.1" defer></script>
 </body>
 </html>

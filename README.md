@@ -1,3 +1,13 @@
+# Kids World v1.0.26.1 — Compact Navigation
+
+Manja nadogradnja na Family Edition v1.0.26. Početna i Igre prikazuju kartice igara bez velikih navigacijskih bannera. Na računalu su prečaci u grupiranom lijevom izborniku, na mobitelu pod Više. Posebne misije imaju izravan pristup albumu; postojeći prikaz nagrada ostaje dostupan. Nema izmjena spremljenih podataka, nagrada ni pravila igara.
+
+## Nadogradnja
+
+Izvezi JSON sigurnosnu kopiju. Raspakiraj `Kids_World_v1.0.26.1_GitHub_Update.zip` u postojeći repozitorij v1.0.26 i zamijeni istoimene datoteke. Zadrži istu adresu. Primijeni nadogradnju i dubinski provjeri offline paket (270/270 resursa). Na mobitelu provjeri izbornik Više i pokretanje igre.
+
+---
+
 # Kids World v1.0.26 — Family Edition
 
 Zadržano je svih 36 igara, postojeći profili, Smart Learning, Connected Universe, Personal World, zvjezdice i lokalni napredak. Family Edition uvodi prošireni Roditeljski kutak, dobrovoljni tjedni plan i 12 obiteljskih aktivnosti bez ekrana. Nema računa, oblaka, oglasa ili obveznog vremena igranja.
