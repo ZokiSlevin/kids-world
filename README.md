@@ -1,3 +1,12 @@
+# Kids World v1.0.26.2 — Mini Golf & Music
+
+- Mini Golf World: dodirni ili povuci bilo gdje po terenu da podesiš smjer i snagu, zatim pritisni Udari. Strelica i postotak vidljivi su na terenu. Opcionalno koristi praćku (povuci unatrag i pusti) ili klizače.
+- Prerađeno je svih 50 terena (10 tipova u 5 svjetova): zavoji, slalom, okrugli odbojnici, prolazi, različite lokalne podloge i vodene prepreke. U vodi se loptica vraća na mjesto zadnjeg udarca, a udarac se broji. Pomoć označava prolaz, ne zadanu snagu. Stari zapisi i medalje ostaju; novi rekordi terena čuvaju se zasebno.
+- Music and Dance: oznake DO, RE, MI, FA, SO, LA, TI, DO↑ u studiju, glazbenoj školi, vježbama i teoriji. Frekvencije i postojeće skladbe nisu mijenjane.
+- Bez novih igara ili resursa. Izvezi JSON sigurnosnu kopiju i zamijeni datoteke iz Update ZIP-a u korijenu verzije 1.0.26.1. Provjeri dubinski offline paket (270/270 resursa).
+
+---
+
 # Kids World v1.0.26.1 — Compact Navigation
 
 Manja nadogradnja na Family Edition v1.0.26. Početna i Igre prikazuju kartice igara bez velikih navigacijskih bannera. Na računalu su prečaci u grupiranom lijevom izborniku, na mobitelu pod Više. Posebne misije imaju izravan pristup albumu; postojeći prikaz nagrada ostaje dostupan. Nema izmjena spremljenih podataka, nagrada ni pravila igara.
