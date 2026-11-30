@@ -1,14 +1,25 @@
-# Kids World v1.0.15 — How to Play · All Games
+# Kids World v1.0.16 — Discovery Universe
 
-Igra sadrži 18 svjetova i radi bez korisničkog računa, Cloud Savea i vanjskih API-ja. Grafika i postojeći format profila ostaju sačuvani. Podaci se spremaju na uređaju, u pregledniku i na adresi na kojoj je igra otvorena.
+21 igra u tri kategorije. Potpuno lokalno igranje, bez računa, Cloud Savea ili vanjskih API-ja. Sačuvani su postojeći podaci i ilustracije.
 
 ## Objavljivanje na GitHub Pages
 
-**Cijeli paket:** raspakirajte `Kids_World_v1.0.15_GitHub_Pages.zip` u korijen stranice tako da `index.html`, `sw.js`, `art/` i `icons/` budu na istoj razini. Objavite cijeli sadržaj. Datoteka `.nojekyll` mora ostati u korijenu.
+**Cijeli paket:** raspakirajte `Kids_World_v1.0.16_GitHub_Pages.zip` u korijen repozitorija. `index.html`, `sw.js`, `art/` i `icons/` trebaju biti na istoj razini. `.nojekyll` mora ostati u korijenu.
 
-**Mala nadogradnja s v1.0.14:** u Postavkama izvezite JSON sigurnosnu kopiju. Raspakirajte `Kids_World_v1.0.15_GitHub_Update.zip` i učitajte sve datoteke u korijen postojećeg repozitorija. Mape `art/` i `icons/` nisu mijenjane. Nakon objave otvorite igru dok je mreža dostupna i, ako je ponuđeno, primijenite nadogradnju u Postavkama. Provjerite cijeli offline paket. Nakon toga za igru nije potreban internet.
+**Nadogradnja s v1.0.15:** najprije izvezite JSON sigurnosnu kopiju. U postojeću mapu `art/` učitajte novih pet datoteka iz istoimene mape unutar ZIP-a. Zatim učitajte sve datoteke iz korijena `Kids_World_v1.0.16_GitHub_Update.zip` u korijen repozitorija. Ne mijenjajte postojeću adresu. Nakon objave primijenite nadogradnju i dubinski provjerite offline paket (178 resursa).
 
-Nemojte mijenjati adresu stranice ako želite da postojeći lokalni napredak ostane automatski dostupan. Ako se adresa promijeni, izvezite podatke sa stare adrese i uvezite JSON na novoj.
+## Discovery Universe
+
+- Word Adventure: šest područja — slaganje riječi, slovo koje nedostaje, slogovi, rečenice prema predlošku, vrste riječi i pravopis. 90 ilustriranih pojmova; slogovi i pravopis iz kuriranog lokalnog skupa.
+- World Explorer: osam područja — hrvatski gradovi, sjedišta svih županija i Grada Zagreba, prirodna blaga, odabrane države Europe i svijeta, glavni gradovi, zastave i kontinenti. Karta je shematska (Natural Earth low resolution); hrvatska prirodna blaga prikazana su približnim točkama, a granice županija nisu uključene. 57 zastava je pohranjeno lokalno. Putovnica pamti jedinstvene pečate po području.
+- Code Quest: tri područja — slijed naredbi, petlje s 2–5 ponavljanja i uvjet ako/inače. Naredbe se mogu premještati, brisati i pokretati od početka. Izazovi zahtijevaju skupljanje kristala i dolazak do cilja.
+- Klasična vježba ima 5, 8 ili 10 zadataka, pet težina i opcionalnu pomoć. Nema odbrojavanja. Sve tri igre uključuju beskrajnu avanturu, Smart Learning, interaktivne vodiče, zasebne rekorde, reset, roditeljsku statistiku i 9 novih misija.
+- Nema automatskog spremanja nezavršene partije. Geografski pečati spremaju se nakon uspješnog odgovora.
+- Karte: Natural Earth (public domain, https://www.naturalearthdata.com/). Zastave i sličice pojmova: rasterizirani Noto Emoji glifovi; atribucija i licenca u `THIRD_PARTY_DISCOVERY.txt`. Tri naslovne ilustracije su originalne za Kids World.
+
+## Napomena o testiranju
+
+Programske provjere generatora i Smart Learninga te Chromium s izravno učitanim sadržajem i simuliranim lokalnim spremanjem. Lokalni URL blokiran je u testnom pregledniku pa stvarna instalacija servisnog radnika, IndexedDB i offline pokretanje na fizičkom mobitelu ostaju za korisničku provjeru.
 
 ## Novo u v1.0.15 — How to Play · All Games
 
