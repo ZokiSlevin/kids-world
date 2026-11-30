@@ -182,3 +182,13 @@ Provjera u ovom izdanju obavljena je u pregledniku na računalu s različitim ve
 - Tri interaktivna vodiča, beskrajne avanture (ponavljanje tematskih sadržaja), 9 nagradnih misija i 5 medalja.
 - Sprema nedovršene recepte, rute i stripove po profilu, kompatibilno s JSON sigurnosnim kopijama i resetom pojedine igre. Nema novih računa ni vanjskih ovisnosti.
 - Nadogradnja iz v1.0.19: izvezi JSON kopiju, učitaj nove WebP ilustracije u `art/`, ostale datoteke u korijen postojećeg repozitorija. Nemoj brisati audio/ ni postojeće resurse. Potvrdi nadogradnju te provjeri integritet offline paketa (261 resurs).
+
+
+## v1.0.21 – Master Logic
+
+- 36 igara (12 Uči i istražuj, 12 Zabava i kreativnost, 12 Mozgalice i logika).
+- Tangram World: 36 geometrijskih silueta bez preklapanja, 3–7 dijelova; na naprednim razinama svih sedam klasičnih tangram dijelova. Odabir dijela i mjesta, rotacija za 90°, zrcaljenje paralelograma, pomoć, opcionalne unutarnje crte i poništavanje poteza. Figure su geometrijski mozaici, a postavljanje se vrši na unaprijed zadana mjesta.
+- Marble Machine: 36 provjereno rješivih strojeva, 5×5, 6×7, 7×9; promjenjive/fiksne rampe, kamenje, kristali i 1–2 obojena izlaza. Diskretna simulacija spuštanja po redovima (nije puni fizikalni simulator). Kuglice putuju jedna za drugom. Pomoć i poništavanje.
+- Little Detective: 36 malih nenasilnih slučajeva, 3–5 osoba, 3–4 kartice dokaza, usporedba podataka, bilješke s precrtavanjem, provjera zaključka i pomoć.
+- Tri interaktivna vodiča, beskrajne avanture (ponavljanje 36 razina), 9 nagradnih misija i 6 medalja. Nedovršene igre, razine, roditeljska statistika, JSON sigurnosne kopije i pojedinačni reset po profilu. Bez računa, cloud savea i vanjskih ovisnosti.
+- Nadogradnja iz v1.0.20: izvezi JSON kopiju, učitaj nove WebP ilustracije u `art/`, ostale datoteke u korijen postojećeg repozitorija. Nemoj brisati audio/ ni postojeće resurse. Potvrdi nadogradnju te provjeri integritet offline paketa (267 resursa).
