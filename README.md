@@ -1,3 +1,32 @@
+# Kids World v1.0.22 — Quality & Performance
+
+36 igara, po 12 u svakoj kategoriji. Ova verzija optimizira postojeće igre, bez dodavanja novih i bez promjene formata lokalnih podataka.
+
+## Nadogradnja s v1.0.21
+
+1. Izvezi JSON sigurnosnu kopiju napretka svih profila iz Postavki. Ne objavljuj osobnu sigurnosnu kopiju na GitHubu.
+2. Raspakiraj `Kids_World_v1.0.22_GitHub_Update.zip` i zamijeni istoimene datoteke u korijenu postojećeg repozitorija. Mape `art/`, `audio/` i `icons/` ne mijenjaju se. Nemoj brisati druge datoteke.
+3. Ako imaš stariju verziju od v1.0.21, koristi kompletan `Kids_World_v1.0.22_GitHub_Pages.zip`. Zadrži istu adresu i putanju GitHub Pagesa radi postojeće lokalne pohrane.
+4. Otvori aplikaciju na mreži, primijeni ponuđenu nadogradnju, potvrdi oznaku v1.0.22 i u Postavkama pokreni dubinsku provjeru offline paketa (267/267 resursa). Instalirani PWA zatvori, uključi zrakoplovni način i ponovno pokreni aplikaciju; provjeri igre, audio u English Questu, profile i pohranu nakon zatvaranja.
+
+## Što je promijenjeno
+
+- Ispravljeno mjerenje aktivnog vremena u roditeljskoj i pojedinačnoj statistici, bez uračunavanja pauze. Povijesni zapisi nisu preračunati.
+- Manje nepotrebnih izmjena DOM-a: HUD i status lokalne pohrane osvježavaju se samo pri promjeni; naslovnice 36 igara učitavaju se odgođeno. Zajednička animacijska petlja ograničava ažuriranja na najviše približno 60 Hz; Dino Life ažurira svoj model približno 10 Hz. Statične zagonetke bez animacije koriste sat aktivnog vremena umjesto prazne animacijske petlje.
+- Prilagođene dodirne kontrole, posebno Kocke u padu, Magic Paint, Sudoku World, English Quest i druge igre. Paleta boja Magic Painta ima dva reda s vodoravnim pomicanjem. Guste ploče zagonetki zadržavaju svoj raspored.
+- Service worker prije aktivacije provjerava verziju, popis, duljinu i SHA-256 sadržaja offline resursa. Neispravan novi paket odbija se, a njegova nepotpuna predmemorija briše. Nema novih mrežnih ovisnosti.
+
+## Provjera
+
+- Chromium: svih 36 igara otvorilo je prvi vodič i pokrenulo stvarnu igru; 320 × 720, 390 × 844 i 1440 × 900 px; provjera pauze, nastavka i završavanja sesije. Nema vodoravnog prelijevanja dokumenta niti JavaScript iznimaka u tim testovima. Za svih 36 dodatno su provjerene odabrane interakcije u igrama; nije odigrana svaka razina i svaki način igre.
+- 12 igara Brain Challenge, Knowledge Universe, Creative Universe i Master Logic: opsežnije regresije, uključujući dovršavanje zagonetki, spremanje i nastavak, izvoz stripa, audio dekodiranje, uvoz JSON-a, napredak i reset.
+- Simulirani Service Worker/Cache API: 267/267 resursa, offline navigacija, MP3 rasponi bajtova, odbijanje oštećenog sadržaja i pogrešnog manifesta. Stvarna HTTP navigacija u testnom pregledniku bila je blokirana, pa nisu testirani stvarni PWA install, IndexedDB i offline pokretanje na fizičkom uređaju. Test pohrane koristi simulirani localStorage. Mjerenja performansi su laboratorijska, ne predstavljaju ukupno ubrzanje aplikacije ili uštedu baterije.
+- Nije izrađen APK niti je izvršena objava na GitHubu.
+
+---
+
+## Prethodne verzije (povijesne upute)
+
 # Kids World v1.0.19 — Knowledge Universe
 
 30 igara u tri kategorije: 12 u Uči i istražuj, 9 u Zabava i kreativnost, 9 u Mozgalice i logika. 36 novih tematskih lekcija s ukupno 180 aktivnosti. Aplikacija je i dalje lokalna, bez računa, Cloud Savea, oglasa ili vanjskih API-ja.
