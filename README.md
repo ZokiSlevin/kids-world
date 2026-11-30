@@ -1,3 +1,32 @@
+# Kids World v1.0.24 — Connected Universe
+
+Svih 36 igara, postojeći Connected World, Smart Learning, klasične kampanje, trgovine, kolekcije, profili i napredak ostaju dostupni. Novi način igranja potpuno je lokalni i dobrovoljan.
+
+## Nadogradnja s v1.0.23
+
+1. Izvezi JSON sigurnosnu kopiju napretka svih profila iz Postavki. Ne objavljuj osobnu sigurnosnu kopiju na GitHubu.
+2. Raspakiraj `Kids_World_v1.0.24_GitHub_Update.zip` i zamijeni istoimene datoteke te dodaj `expeditions.js` u korijen postojećeg repozitorija. Mape `art/`, `audio/` i `icons/` ne mijenjaju se. Nemoj brisati druge datoteke.
+3. Ako imaš stariju verziju, koristi kompletan `Kids_World_v1.0.24_GitHub_Pages.zip`. Zadrži istu adresu i putanju GitHub Pagesa radi postojeće lokalne pohrane.
+4. Primijeni nadogradnju i dubinski provjeri offline paket (268/268 resursa). Nakon toga testiraj instaliranu aplikaciju u zrakoplovnom načinu, uključujući zatvaranje i ponovno pokretanje, profile i zvuk.
+
+## Connected Universe
+
+- Mapa svjetova dostupna je na Početnoj, u Igrama, Mojem svijetu, Nagradama i Napretku. Ima šest tematskih područja i 12 ekspedicija s po tri postaje. Svaka od 36 igara pojavljuje se točno jednom. Ekspedicije se mogu započeti u bilo kojem redoslijedu; postaje unutar ekspedicije slijede redom.
+- Postaja pokreće postojeću Smart Learning vježbu s preporučenim područjem i trenutačnom težinom aktivnog profila. Pečat se dodjeljuje samo ako postoji valjan rezultat dovršene vježbe ili, u igrama koje mjere ostvarenje cilja, najmanje 60% cilja. Četiri vođena zadatka potvrđuje dijete; nema ocjenjivanja kreativnog rada. Otvaranje ili nedovršeni izlazak ne daje pečat. Uobičajena Smart Learning evidencija i nagrade ostaju.
+- Završetak tri postaje otključava blago u albumu i omogućuje jednokratno preuzimanje 60 XP i 12 zvjezdica. Ukupno 12 blaga, šest priča nakon obje ekspedicije u području i završna stranica Čuvar povezanih svjetova nakon svih 12 ekspedicija. Ukupna dodatna nagrada ako se preuzmu sve: 720 XP i 144 zvjezdice. Slobodno igranje nikada nije zaključano.
+- Napredak i preuzete nagrade spremaju se u novi opcionalni objekt `expeditions` unutar postojećeg lokalnog profila i JSON kopije. Nema retroaktivnog dodjeljivanja pečata starim igrama. Pojedinačni reset igre zadržava povijesne ekspedicijske pečate, blaga i preuzete nagrade. Roditeljski kutak prikazuje ukupne ekspedicijske rezultate za odabrani profil; ne filtriraju se prema datumu. Nema vremenskih rokova, rangiranja ni obaveznog dnevnog igranja.
+- Zadržane su stare povezane misije (njihov se izvorni opseg ne mijenja), trgovine i avatar; osvježeni su zastarjeli opisi ukupnog broja igara.
+
+## Provjera
+
+- Model: 36 postaja, 12 jednokratnih nagrada, šest priča, završna stranica; provjerene neispravne i ponovljene postaje, prerano i dvostruko preuzimanje, neispravni uvezeni podaci i odvojeni profili.
+- Chromium: svih 36 stvarnih igara pokrenuto iz odgovarajućih postaja uz pripremljene testne zapise; izlazak bez rezultata ne dodjeljuje pečat. Odigrana cijela ekspedicija English Quest → Little Chef → Little Detective, stvarni napredak između postaja i preuzimanje nagrade; dodatno potvrđen vođeni Dino zadatak. Testirani album, otključavanje priče, uvoz JSON-a, reset igre, profili, roditeljski kutak i prikazi na 320/390/1440 px. Nema JS iznimaka u tim testovima. Nisu odigrane sve razine niti svih 36 ekspedicijskih postaja do završetka.
+- Simulirani Service Worker/Cache API: 268/268, dubinska provjera, offline navigacija i MP3 rasponi; odbijene četiri neispravne nadogradnje. Stvarni instalirani PWA, IndexedDB i fizički uređaji još nisu provjereni. Test preglednika učitava stvarni HTML/CSS/JS izravno u dokument uz simuliranu lokalnu pohranu. Nije izrađen APK niti izvršena objava.
+
+---
+
+## Prethodne verzije (povijesne upute)
+
 # Kids World v1.0.23 — Smart Learning Universe
 
 Sve 36 igre ostaju dostupne. Smart Learning je dobrovoljan, radi lokalno i odvojeno po profilu, bez interneta, računa, AI servisa ili novih ovisnosti.
