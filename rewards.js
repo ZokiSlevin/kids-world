@@ -19,7 +19,8 @@
  ['paint','🎨','Čarobna mašta','dovršenih kreativnih razina',[1,5,20],p=>levels(p,'paint')],
  ['racing','🏁','Trkaća legenda','bodova u novoj utrci / avanturi',[30,100,250],raceBest],
  ['fruit','🍓','Vesela berba','završenih voćnih misija',[1,5,20],p=>wins(p,'fruit')],
- ['dino','🦕','Dino obitelj','izlegnutih prijatelja',[2,6,11],pets]
+ ['dino','🦕','Dino obitelj','izlegnutih prijatelja',[2,6,11],pets],
+ ...window.KWLogic.catalog.map(g=>[g.id,g.emoji,g.name,g.id==='blocks'?'različitih dovršenih misija':'riješenih različitih razina',g.id==='blocks'?[1,2,4]:[1,10,30],p=>window.KWLogic.solvedCount(p,g.id)])
  ];
  const missions=tracks.flatMap(([game,icon,title,unit,targets,value])=>targets.map((target,i)=>({id:`${game}-${i+1}`,game,icon,title:`${title} · ${['Bronca','Srebro','Zlato'][i]}`,desc:`${target} ${unit}`,target,value,xp:[25,50,100][i],stars:[5,10,20][i],tier:i+1})));
  const special=[
