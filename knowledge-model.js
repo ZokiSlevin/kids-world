@@ -3,7 +3,7 @@
 const content=window.KWKnowledgeContent,ids=['english','science','nature'],counts={english:12,science:12,nature:12};
 const int=(x,a,b,d=a)=>Number.isFinite(+x)?Math.max(a,Math.min(b,Math.floor(+x))):d;
 const level=(id,n)=>int(n,1,counts[id]);
-const lesson=(id,n)=>content[id][level(id,n)-1];
+const lesson=(id,n)=>(id==='english'&&window.KWLanguage?.lang==='en'&&window.KWEnglishLearning?window.KWEnglishLearning.lessons:content[id])[level(id,n)-1];
 const tier=n=>n<=4?'Početni':n<=8?'Srednji':'Napredni';
 const fields=id=>[['knowledgeLevel','Tematska lekcija',content[id].map((l,i)=>[String(i+1),`${i+1} · ${l.title}`])]];
 const modes=['classic','write','listen'];const englishMode=v=>modes.includes(v)?v:'classic';const sessionKey=(id,n,mode)=>id==='english'&&englishMode(mode)!=='classic'?`${n}|${englishMode(mode)}`:String(n);

@@ -12,7 +12,7 @@ function linear(c,x,y,X,Y,stops){let g=c.createLinearGradient(x,y,X,Y);stops.for
 function radial(c,x,y,r,stops){let g=c.createRadialGradient(x-r*.28,y-r*.31,r*.06,x,y,r);stops.forEach(([p,v])=>g.addColorStop(p,v));return g}
 function shine(c,x,y,r,color='#ffe4a2'){path(c,color,c=>{for(let i=0;i<8;i++){let a=i*Math.PI/4-Math.PI/2,k=i%2?r*.27:r;const X=x+Math.cos(a)*k,Y=y+Math.sin(a)*k;i?c.lineTo(X,Y):c.moveTo(X,Y)}})}
 function glow(c,x,y,r,color){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');dot(c,x,y,r,g)}
-function label(c,s,x,y,sz,col='#fff',weight=800){c.fillStyle=col;c.font=`${weight} ${sz}px system-ui,sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y)}
+function label(c,s,x,y,sz,col='#fff',weight=800){c.fillStyle=col;c.font=`${weight} ${sz}px system-ui,sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText(window.KWLanguage.t(s),x,y)}
 function burst(a,x,y,palette,n=14){for(let i=0;i<n;i++){let k=random(0,TAU),v=random(25,110);a.push({x,y,vx:Math.cos(k)*v,vy:Math.sin(k)*v-18,life:random(.35,.85),color:pick(palette),size:random(2,4)})}if(a.length>160)a.splice(0,a.length-160)}
 function drawBurst(c,a,dt){for(let i=a.length-1;i>=0;i--){let p=a[i];p.life-=dt;if(p.life<=0){a.splice(i,1);continue}p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=45*dt;c.globalAlpha=clamp(p.life*2,0,1);shine(c,p.x,p.y,p.size,p.color)}c.globalAlpha=1}
 function button(api,id,fn){$(id,api.root).onclick=()=>{if(api.alive&&!api.paused)fn()}}
