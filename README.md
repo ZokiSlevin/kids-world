@@ -1,3 +1,15 @@
+# Kids World v1.0.26.4 — Learning & Playability
+
+- Math Adventure: automatski nastavak 1,4 sekunde nakon točnog odgovora u svim vrstama zadataka, bez dodatnog klika. Netočan odgovor zadržava zadatak. Pauza zaustavlja odbrojavanje. Složeni interaktivni zadaci zadržavaju potvrdu odgovora.
+- World Explorer: nizinski, brežuljkasti, gorski i primorski zavičaj; po 12 novih pitanja, objašnjenja i ilustracija područja. Slobodno i Smart Learning podržavaju nove teme; postojeći redoslijed kampanje je očuvan.
+- Code Quest: nakon uspjeha prikazuje Python ekvivalent stvarno složenih naredbi, uključujući petlje i uvjete, te cjelovit samostalan primjer s pomoćnim funkcijama. Python se ne izvršava u aplikaciji.
+- Science Lab: animirane demonstracije svih 12 vrsta pokusa, objašnjenje nakon demonstracije, ponavljanje bez dodatnih bodova, pauza i smanjeno kretanje.
+- Mini Golf World: izravan udarac pri otpuštanju prsta ili miša na terenu; prekid dodira ne puca. Klizači i gumb ostaju kao alternativa. Vodič je usklađen.
+- Dodatno: fokus tipkovnice, prečaci za odabir odgovora u Word Adventureu i World Exploreru, Sudoku navigacija bez preskakanja retka, očuvanje fokusa, opis sukoba i bilješki; Traffic Escape sigurniji prekid povlačenja i poruka pri blokiranom smjeru.
+- Zadržano svih 36 igara, lokalna pohrana i prethodni napredak. Prije nadogradnje izvezi JSON sigurnosnu kopiju. Offline paket: 270 resursa, bez novih vanjskih ovisnosti.
+
+---
+
 # Kids World v1.0.26.3 — Guided Play
 
 - Svih 36 igara: isti pristup „Kako se igra?”, pokazni primjeri s animiranim pokazivačem, ponavljanje i neobvezna samostalna vježba. Vodiči prikazuju pojednostavljene situacije i ne mijenjaju rezultat, valute ni spremljeni sadržaj.
