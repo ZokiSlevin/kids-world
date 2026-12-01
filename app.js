@@ -114,7 +114,7 @@ addField('racing','raceWeather','Vremenski uvjeti',[['dry','☀ Suha staza'],['r
 addField('racing','parkingCourse','Parkirni poligon',[['forward','Okomito naprijed'],['reverse','Okomito unatrag'],['parallel','Bočno parkiranje']],'forward');
 addField('racing','driftSeconds','Trajanje drift izazova',[['30','30 sekundi'],['60','60 sekundi'],['90','90 sekundi']],'60');
 addField('racing','raceLength','Turbo Circuit · duljina',[['3','3 kruga'],['5','5 krugova'],['endless','Beskonačna utrka']], 'endless');
-const circuitShapes=[['classic','Originalni okrug (prema okolišu)'],['oval','Brzi oval'],['arena','Stadionski okrug'],['kidney','Zavojita laguna'],['technical','Tehnički okrug']];
+const circuitShapes=[['classic','Originalni okrug (prema okolišu)'],['oval','Brzi oval'],['arena','Stadionski okrug'],['kidney','Zavojita laguna'],['technical','Tehnički okrug'],['rally','Rally dolina · makadam i zemlja'],['forest','Šumski zavoj · zemlja i trava'],['alpine','Planinski okrug · asfalt i makadam']];
 addField('racing','circuitShape','Turbo Circuit · oblik staze',circuitShapes,'classic');
 addField('racing','lanePace','Tri trake · ubrzavanje',[['gradual','Postupno (svakih 15 s)'],['fast','Brzo (svakih 10 s)'],['expert','Ekstremno (svakih 6 s)'],['steady','Stalna brzina'],['classic','Klasično (prema bodovima)']],'gradual');
 addField('racing','laneStart','Tri trake · početna brzina',[['slow','Sporija'],['standard','Standardna'],['quick','Brža']],'standard');

@@ -1,3 +1,13 @@
+# Kids World v1.0.29 — Adventure & Simulation
+
+- Turbo Racing: tri nova kružna oblika (Rally dolina, Šumski zavoj, Planinski okrug) uz pet starih; nove dionice makadama, zemlje i trave s razlikama u ubrzanju, kočenju, maksimalnoj brzini i prianjanju, uz postojeće vremenske uvjete. Obojene dionice na stazi i preglednom tlocrtu, oznake i pokazatelj trenutačne podloge. Novi oblici dostupni u slobodnim kružnim utrkama, driftu i garažnom treningu; stari oblici i njihovi rekordi ostaju. Simulacija je 2D i nije realni model pneumatika.
+- Little Chef: nakon točnog redoslijeda slijedi virtualna priprema svih 24 recepta s različitim potezima za rezanje, miješanje, ulijevanje, zagrijavanje, oblikovanje i dodavanje. Radna površina reagira na povlačenje ili dodir, a velik gumb služi kao alternativa. Napredak se sprema nakon svakog poteza; prekinuta gesta ne broji se. Stari zapis usred recepta učitava se, stari dovršeni recepti ostaju. Postojeće tri faze bodovanja zadržane; priprema ne daje zasebne bodove. Priprema je stilizirana simulacija, ne uputa za kuhanje.
+- Little Detective: istraživanje u ilustriranim prostorijama s interaktivnim predmetima za sve 36 slučajeva. Četiri vizualna istražna kutka; klik na predmet otvara isti stvarni dokaz kao dosadašnja kartica. Bilježnica, pomoć, osoba i jedinstvena rješenja ostaju. Nije promijenjen izvorni tekst slučajeva; scene predstavljaju prostor za istraživanje dokaza, ne točnu lokaciju događaja.
+- Dino World: tri male zajedničke aktivnosti (Dodaj lopticu, Skrivača, Tragovi u vrtu) dostupne u vrtu i igraonici nakon izlijeganja, kad je dino budan i kod kuće. Broj dovršetaka pamti se po dinosauru i lokalnom profilu. Nema odbrojavanja, novih zvjezdica, XP-a ili izravne potrošnje energije; postojeći sustav potreba i odmora i dalje radi. Aktivnosti u tijeku ne spremaju se, ali dnevnik dovršenih igara ostaje; reset ljubimca resetira i njegov dnevnik.
+- Ažurirani Guided Play vodiči za četiri igre (uključujući drift). Svih 36 igara, postojeći profili i napredak, radionice iz Creative Freedom i prethodne nadogradnje ostaju. Bez vanjskih ovisnosti ili novih medija. 271 offline resurs. Prije nadogradnje izvezi JSON sigurnosnu kopiju i učitaj samo datoteke Update paketa ako si na v1.0.28.
+
+---
+
 # Kids World v1.0.28 — Creative Freedom
 
 - Tangram World: povlačenje iz zbirke na zadanu siluetu u klasičnim slagalicama. Nova radionica Slobodno slaganje sa svih sedam dijelova, slobodnim položajima, zakretanjem za 90°, zrcaljenjem paralelograma, finim pomicanjem, poništavanjem/ponavljanjem, tri imenovana projekta i PNG izvozom. Slobodno platno dopušta preklapanje, nema bodovanja ni provjere siluete.
