@@ -1,3 +1,11 @@
+# Kids World v1.0.30.1 — Navigation Polish
+
+- Ujednačen gumb Natrag u zaglavlju igara i logičkih vodiča: lokalna SVG strelica, čitljiv natpis, najmanje 44 × 44 CSS px, stanja hover, focus i active. Na uskim zaslonima i niskom vodoravnom prikazu ostaje ikona s pristupačnim nazivom.
+- Postojeća funkcija povratka, kontrole igara i format lokalnih podataka nisu mijenjani.
+- Nadogradnja s v1.0.30: izvezi JSON sigurnosnu kopiju i učitaj Update paket. Offline paket: 271 resurs.
+
+---
+
 # Kids World v1.0.30 — Final Polish
 
 - Svih 36 igara zadržano; nema novih igara, medija, ovisnosti ni promjene formata profila.

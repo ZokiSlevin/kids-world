@@ -826,3 +826,33 @@ body.kw-paused{overflow:hidden}.kw-pause{align-items:safe center;justify-items:c
 @media(max-width:600px){.kw-browser-fields{grid-template-columns:minmax(0,1fr) auto}.kw-browser-fields label:first-child{grid-column:1/-1}.kw-game-browser{padding:10px 12px}.kw-browser-fields button{padding-inline:10px}}
 @media(max-width:600px) and (pointer:coarse){.kw-quick-colors{grid-template-columns:repeat(auto-fit,minmax(44px,1fr));grid-template-rows:none;grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;touch-action:pan-y}.kw-quick-colors button{width:100%;max-width:none;height:44px}.kw-quick-colors-label{margin-bottom:3px}}
 @media(max-height:500px) and (orientation:landscape){.kw-pause{align-items:start;padding-block:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-bottom))}.kw-pause-card{max-width:460px;gap:6px}.kw-pause-card button{min-height:40px}}
+
+
+/* v1.0.30.1 Navigation Polish: one clear, accessible Back button. */
+.game-heading .back.kw-back-button,
+body.kw-playing .game-heading .back.kw-back-button,
+body:has(#gameContent.circuit-premium) .game-heading .back.kw-back-button {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  flex:0 0 auto;min-width:44px;min-height:44px;padding:10px 15px;
+  border:1px solid #7693c5;border-radius:14px;
+  background:linear-gradient(155deg,#36568a,#263d6b);
+  color:#f5f8ff;box-shadow:0 3px 0 #111e3e,inset 0 1px 0 #ffffff17;
+  font-size:14px;font-weight:800;line-height:1.15;white-space:nowrap;
+  touch-action:manipulation;transition:background .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease;
+}
+.kw-back-button .kw-back-icon{display:block;width:23px;height:23px;flex:none;color:#ffdd88;pointer-events:none}
+.kw-back-button .kw-back-label{display:block;pointer-events:none}
+@media (hover:hover) and (pointer:fine){
+ .game-heading .back.kw-back-button:hover:not(:disabled){filter:none;background:linear-gradient(155deg,#45679e,#304e82);border-color:#ffdd88;box-shadow:0 3px 0 #111e3e,inset 0 1px 0 #ffffff25}
+}
+.game-heading .back.kw-back-button:active:not(:disabled){filter:none;transform:translateY(2px);box-shadow:0 1px 0 #111e3e;background:#24395f}
+.game-heading .back.kw-back-button:focus-visible{outline:3px solid #ffdb82;outline-offset:3px}
+.game-heading .back.kw-back-button+div{min-width:0}
+@media(max-width:760px){
+ .game-heading .back.kw-back-button,body.kw-playing .game-heading .back.kw-back-button,body:has(#gameContent.circuit-premium) .game-heading .back.kw-back-button{min-width:44px;min-height:44px;padding:9px 11px;gap:6px;border-radius:13px;font-size:13px}
+}
+@media(max-width:360px), (orientation:landscape) and (max-height:500px) and (max-width:1100px){
+ .game-heading .back.kw-back-button,body.kw-playing .game-heading .back.kw-back-button,body:has(#gameContent.circuit-premium) .game-heading .back.kw-back-button{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;gap:0}
+ .kw-back-button .kw-back-label{display:none}
+}
+@media(prefers-reduced-motion:reduce){.game-heading .back.kw-back-button{transition:none}}
