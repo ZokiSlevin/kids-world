@@ -1,3 +1,16 @@
+# Kids World v1.0.30 — Final Polish
+
+- Svih 36 igara zadržano; nema novih igara, medija, ovisnosti ni promjene formata profila.
+- Igre: pretraživanje naziva, opisa i hrvatskih pojmova (s dijakritikom ili bez), filtar triju kategorija, broj rezultata i zadržavanje upita te položaja popisa pri povratku.
+- Magic Paint: svih 16 brzih boja prikazano u prilagodljivim redovima, bez bočnog izlaska kontrola iz vidljivog prostora. Na vrlo uskom zaslonu paleta zauzima više visine.
+- Pauza: pozadina ne prima fokus ni interakciju, fokus se vraća nakon nastavka; skrivena kartica ne nastavlja igru. Kampanjske mozgalice ne otvaraju rezultat dok su pauzirane. Guided Play koristi stvarni odabrani Smart Learning plan, zaustavlja demonstraciju u skrivenoj kartici; otvara se samo pripadajući način postavki.
+- Spremanje: neuspjela izrada ili promjena profila vraća prethodno stanje; novi profil inicijalizira postojeće Dino/Connected podatke prije spremanja. Manje nepotrebnih izmjena zaglavlja pri osvježavanju.
+- Offline: ponovno preuzimanje iste verzije dostupno ako nedostaju ili su oštećeni resursi; prvo se provjerava privremena predmemorija, zatim obnavlja aktivna. Dubinska provjera 271 resursa (270 SHA-256 zapisa i manifest). Druga otvorena kartica dobiva obavijest o novom aktivnom workeru. Za popravak je potreban internet; igranje s kompletnim paketom ne zahtijeva internet.
+- Testovi: 36 igara na 4 veličine zaslona u zadanim Slobodno i Smart Learning postavkama, reprezentativne funkcionalne regresije, izvoz/uvoz JSON-a i simulirani Cache API. Ne predstavlja potpuno odigravanje svih razina, test stvarne PWA instalacije, IndexedDB-a ili fizičkog Android/iOS uređaja.
+- Prije nadogradnje izvezi JSON sigurnosnu kopiju. Učitaj samo datoteke Update paketa ako si na v1.0.29; dubinski provjeri offline paket nakon objave.
+
+---
+
 # Kids World v1.0.29 — Adventure & Simulation
 
 - Turbo Racing: tri nova kružna oblika (Rally dolina, Šumski zavoj, Planinski okrug) uz pet starih; nove dionice makadama, zemlje i trave s razlikama u ubrzanju, kočenju, maksimalnoj brzini i prianjanju, uz postojeće vremenske uvjete. Obojene dionice na stazi i preglednom tlocrtu, oznake i pokazatelj trenutačne podloge. Novi oblici dostupni u slobodnim kružnim utrkama, driftu i garažnom treningu; stari oblici i njihovi rekordi ostaju. Simulacija je 2D i nije realni model pneumatika.
