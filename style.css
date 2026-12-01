@@ -856,3 +856,11 @@ body:has(#gameContent.circuit-premium) .game-heading .back.kw-back-button {
  .kw-back-button .kw-back-label{display:none}
 }
 @media(prefers-reduced-motion:reduce){.game-heading .back.kw-back-button{transition:none}}
+
+/* v1.0.31: local interface language, separate from player progress. */
+.kw-language-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:7px 10px;border:1px solid #7693c5;border-radius:12px;background:linear-gradient(155deg,#36568a,#263d6b);color:#ffdc88;font-size:13px;font-weight:850;touch-action:manipulation;flex:0 0 auto;cursor:pointer}
+.kw-language-toggle:hover{border-color:#ffdc88}.kw-language-toggle:focus-visible,.kw-language-choice:focus-visible{outline:3px solid #ffdc88;outline-offset:3px}
+.kw-language-choices{display:flex;flex-wrap:wrap;gap:8px}.kw-language-choice{min-height:44px;padding:8px 14px;touch-action:manipulation}.kw-language-choice[aria-pressed=true]{border-color:#ffda82!important;color:#ffda82!important;background:#344d81!important}.kw-language-note{font-size:.85em;margin-top:8px;color:#c1d5f3}
+body.game-mode #kwLangToggle{display:none!important}
+@media(max-width:600px){#kwLangToggle{padding:5px 7px;min-width:44px}.top-actions{gap:4px}html[lang=en] .nav-label{overflow-wrap:anywhere}html[lang=en] .bottom-nav button{font-size:10px}}
+@media(max-width:360px){.topbar .build-label{display:none}.topbar .eyebrow{font-size:9px}.topbar .profile-button{min-width:0}.topbar .profile-button #profileName{max-width:45px;overflow:hidden;text-overflow:ellipsis}.top-actions{gap:3px}}

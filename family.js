@@ -13,6 +13,6 @@
  function duration(s){s=Math.floor(number(s));const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return h?`${h} h ${m} min`:m?`${m} min ${s%60} s`:`${s} s`}
  const accuracy=(c,w)=>number(c)+number(w)?Math.round(number(c)/(number(c)+number(w))*100)+'%':'\u2014';
  const csvCell=v=>{let s=String(v??'');if(/^(?:[\s\u0000-\u001f]*[=+\-@]|[\t\r\n])/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
- function csv(p,period,catalog){const r=report(p,period);const rows=[['Profil','Razdoblje','Igra','Aktivne sekunde','Spremljene partije','Dovrsene','Tocno','Netocno','Prekinute','Dovrsene avanture']];for(const g of catalog){const s=r.games[g.id]||blank();rows.push([p.name,period==='all'?'Ukupno':period+' dana',g.name,...fields.map(k=>Math.floor(s[k]))])}return '\ufeff'+rows.map(row=>row.map(csvCell).join(';')).join('\r\n')}
+ function csv(p,period,catalog){const r=report(p,period);const tr=x=>window.KWLanguage.t(x);const rows=[['Profil','Razdoblje','Igra','Aktivne sekunde','Spremljene partije','Dovrsene','Tocno','Netocno','Prekinute','Dovrsene avanture'].map(tr)];for(const g of catalog){const s=r.games[g.id]||blank();rows.push([p.name,tr(period==='all'?'Ukupno':period+' dana'),tr(g.name),...fields.map(k=>Math.floor(s[k]))])}return '\ufeff'+rows.map(row=>row.map(csvCell).join(';')).join('\r\n')}
  window.KWFamily={ensure,day,record,report,today,rangeDays,duration,accuracy,csv,blank,number};
 })();

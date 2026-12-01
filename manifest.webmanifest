@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Kids World – Uči, igraj se i istražuj",
+  "name": "Kids World",
   "short_name": "Kids World",
-  "description": "Trideset i šest edukativnih, kreativnih, arkadnih i logičkih igara za djecu.",
+  "description": "36 games for learning, creativity and fun / 36 igara za učenje, kreativnost i zabavu",
   "lang": "hr",
   "start_url": "./index.html",
   "scope": "./",

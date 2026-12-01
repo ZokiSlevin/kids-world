@@ -1,3 +1,16 @@
+# Kids World v1.0.31 - Bilingual Edition Preview
+
+**TESTNO PREDIZDANJE / LOCALIZATION PREVIEW.** Engleski katalog pokriva osnovnu navigaciju, zajednicke postavke i brojne tekstove igara, ali nije potpuni prijevod svih 36 igara. Neprevedene stavke ostaju na hrvatskom. Stabilna prethodna verzija je v1.0.30.1.
+
+- HR/EN u zaglavlju i Postavkama; odabir spremljen lokalno, zasebno od profila.
+- Dvije nove datoteke: `i18n-en.js` i `i18n.js`.
+- Lokalni katalog: 1.524 unosa, ukljucujuci predloske za brojeve i dinamicke prikaze. To nije postotak prevedenosti.
+- Hrvatski jezicni zadaci i izvorni pojmovi u English Questu zadrzani su namjerno; potrebna je posebna pedagoska prilagodba engleske verzije.
+- Offline manifest: 273 resursa, ukljucujuci 272 kontrolna sazetka i manifest.
+- Prije testiranja izvezite JSON backup. Koristite zasebnu testnu granu/stranicu. Nemojte smatrati ovo zavrsnom engleskom verzijom.
+
+## Previous release notes
+
 # Kids World v1.0.30.1 — Navigation Polish
 
 - Ujednačen gumb Natrag u zaglavlju igara i logičkih vodiča: lokalna SVG strelica, čitljiv natpis, najmanje 44 × 44 CSS px, stanja hover, focus i active. Na uskim zaslonima i niskom vodoravnom prikazu ostaje ikona s pristupačnim nazivom.
