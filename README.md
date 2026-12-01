@@ -1,3 +1,13 @@
+# Kids World v1.0.26.3 — Guided Play
+
+- Svih 36 igara: isti pristup „Kako se igra?”, pokazni primjeri s animiranim pokazivačem, ponavljanje i neobvezna samostalna vježba. Vodiči prikazuju pojednostavljene situacije i ne mijenjaju rezultat, valute ni spremljeni sadržaj.
+- 79 varijanti vodiča; 129 koraka, uključujući posebne mini demonstracije za golf, Tangram, Sudoku, Crystal Beam, Marble Machine, Traffic Escape i druge igre. Animacija se ne pokreće sama kad je uključeno smanjeno kretanje.
+- Jasne kartice Smart Learning i Slobodno; prikazuje se samo odabrana skupina postavki. Slobodno uključuje klasičnu igru i postojeće avanture. Dino World ima isti izbor.
+- Vodič se prvi put prikazuje prije pokretanja odabrane varijante. Potvrdi „Ne prikazuj više automatski za ovu igru” i završi ili preskoči vodič. Ručni pristup ostaje u postavkama igre, na gumbu ? i u pauzi. Vodiči se spremaju zasebno po profilu; staro stanje nije obrisano.
+- Bez novih vanjskih ovisnosti ili multimedijskih datoteka. Offline paket: 270 resursa. Izvezi JSON sigurnosnu kopiju i zamijeni datoteke iz Update ZIP-a u korijenu verzije 1.0.26.2.
+
+---
+
 # Kids World v1.0.26.2 — Mini Golf & Music
 
 - Mini Golf World: dodirni ili povuci bilo gdje po terenu da podesiš smjer i snagu, zatim pritisni Udari. Strelica i postotak vidljivi su na terenu. Opcionalno koristi praćku (povuci unatrag i pusti) ili klizače.
