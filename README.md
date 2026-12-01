@@ -1,3 +1,14 @@
+# Kids World v1.0.27 — Advanced Learning
+
+- Math Adventure: odabir, samostalni unos cijelog broja ili kombinirani zadaci. Velika dodirna brojčana tipkovnica, fizička tipkovnica i Enter. Netočan ili nevaljani unos ne mijenja zadatak; točan odgovor automatski nastavlja nakon 1,4 sekunde aktivnog vremena. Interaktivni sat, bojanje razlomka i prepoznavanje oblika zadržavaju svoje kontrole. Rekordi pisanja su odvojeni od starog načina.
+- English Quest: svih 12 lekcija (60 izraza) u izvornom načinu, samostalnom pisanju prijevoda i slušanju/diktatu. Lokalni MP3 zapisi. Provjera tolerira velika/mala slova, razmake i završnu interpunkciju; ne prihvaća pogrešno napisane riječi. Pomoć daje prvo slovo, broj slova ili riječi. Odvojene nedovršene sesije prema načinu, zajednički ukupni napredak po lekciji; rezultati novih načina imaju zasebne oznake.
+- Smart Learning: matematika na razinama 1–2 odabir, 3 kombinirano, 4–5 pisanje za brojčane zadatke. English Quest 1–2 odabir/slaganje, 3–4 pisanje, 5 diktat. Sve postojeće razine i profili ostaju.
+- Music and Dance: opcionalni notni zapis u trima glazbenim vježbama, violinski ključ i visine C4–C5, istaknuta sljedeća nota i praćenje reprodukcije. Zadržani SO i TI, postojeći instrumenti i teorija. Prikaz jednakih trajanja nota nije napredni uređivač partitura.
+- Ažurirana četiri pokazna vodiča za nove načine unosa. Bez novih ovisnosti ili medijskih datoteka. Sačuvano svih 36 igara, prethodni napredak i 270 offline resursa.
+- Prije nadogradnje izvezi JSON sigurnosnu kopiju. Učitaj samo datoteke Update paketa ako si na v1.0.26.4.
+
+---
+
 # Kids World v1.0.26.4 — Learning & Playability
 
 - Math Adventure: automatski nastavak 1,4 sekunde nakon točnog odgovora u svim vrstama zadataka, bez dodatnog klika. Netočan odgovor zadržava zadatak. Pauza zaustavlja odbrojavanje. Složeni interaktivni zadaci zadržavaju potvrdu odgovora.
