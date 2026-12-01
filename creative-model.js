@@ -26,7 +26,9 @@ const poses=[['Stoji','✨'],['Trči','💨'],['Veseli se','🎉'],['Razmišlja'
 const props=[['Bez rekvizita',''],['Zvijezda','⭐'],['Knjiga','📕'],['Karta','🗺️'],['Cvijet','🌻'],['Poklon','🎁'],['Lopta','⚽'],['Raketa','🚀'],['Vlak','🚂'],['Srce','❤️'],['Kristal','💎']];
 const text=(v,max)=>typeof v==='string'?Array.from(v.replace(/[\u0000-\u001f]/g,' ')).slice(0,max).join(''):'';
 const newPanel=(i=0)=>({scene:i%scenes.length,hero:0,friend:9,pose:0,prop:0,bubble:0,line:''});
-function panel(raw,i){return {scene:int(raw?.scene,0,scenes.length-1,i%scenes.length),hero:int(raw?.hero,0,chars.length-1),friend:int(raw?.friend,0,chars.length-1,9),pose:int(raw?.pose,0,poses.length-1),prop:int(raw?.prop,0,props.length-1),bubble:int(raw?.bubble,0,2),line:text(raw?.line,100)};}
+const layoutKeys=['hero','friend','prop','bubble'];
+function cleanLayout(raw){const out={};for(const k of layoutKeys){const p=raw?.[k];if(p&&typeof p.x==='number'&&Number.isFinite(p.x)&&typeof p.y==='number'&&Number.isFinite(p.y)){out[k]={x:Math.max(k==='bubble'?0:22,Math.min(k==='bubble'?100:298,p.x)),y:Math.max(k==='bubble'?0:24,Math.min(k==='bubble'?210:196,p.y))};}}return out;}
+function panel(raw,i){return {layout:cleanLayout(raw?.layout),scene:int(raw?.scene,0,scenes.length-1,i%scenes.length),hero:int(raw?.hero,0,chars.length-1),friend:int(raw?.friend,0,chars.length-1,9),pose:int(raw?.pose,0,poses.length-1),prop:int(raw?.prop,0,props.length-1),bubble:int(raw?.bubble,0,2),line:text(raw?.line,100)};}
 function comicClean(raw,n){const q=item('comic',n),min=n<=12?3:2;let panels=Array.isArray(raw?.panels)?raw.panels.slice(0,6).map(panel):[];while(panels.length<min)panels.push(newPanel(panels.length));return {title:text(raw?.title,50)||q.title,panels,active:int(raw?.active,0,panels.length-1)};}
 function readComic(p,n){return comicClean(p.creative?.comic?.sessions?.[n],n);}
 function comicReady(s,n){return s.panels.length>=(n<=12?3:2)&&s.panels.every(v=>v.line.trim().length>0)&&s.panels.some(v=>v.hero!==9)&& (n>12||new Set(s.panels.map(v=>v.scene)).size>=2);}

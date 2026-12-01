@@ -1,3 +1,16 @@
+# Kids World v1.0.28 — Creative Freedom
+
+- Tangram World: povlačenje iz zbirke na zadanu siluetu u klasičnim slagalicama. Nova radionica Slobodno slaganje sa svih sedam dijelova, slobodnim položajima, zakretanjem za 90°, zrcaljenjem paralelograma, finim pomicanjem, poništavanjem/ponavljanjem, tri imenovana projekta i PNG izvozom. Slobodno platno dopušta preklapanje, nema bodovanja ni provjere siluete.
+- Marble Machine: tri imenovana vlastita stroja, mreža 7 × 8, rampe ↙ ↓ ↘, kameni blokovi, kristali i odabir ulaza/izlaza jedne kuglice. Pokreni, zaustavi, promatraj put i ispravi dizajn. Originalnih 36 zadataka ostaje. Radionica je logička simulacija po redovima, ne potpuna fizika.
+- Train World: tri imenovane mreže 8 × 8 s automatskim povezivanjem susjednih tračnica, granama, postajama i izborom polazišta/cilja. Vlak bira najkraću povezanu rutu, javlja koliko je postaja posjetio. Nepovezana ruta ima jasnu povratnu poruku. Izvornih 30 ruta ostaje.
+- Builder World: šest trajnih parcela (prve tri ostaju), 10 novih elemenata dostupnih bez otključavanja, filter podloga/građevina/otključanih elemenata i izvoz trenutnog prikaza u PNG. Postojeća mreža 12 × 12, misije i uvjeti otključavanja starih elemenata ostaju.
+- Comic Studio: položaj glavnog i drugog lika, rekvizita i govornog oblačića/teksta uređuje se povlačenjem po platnu ili strelicama. Položaji se spremaju zasebno po kadru, kopija kadra je neovisna, vraćanje početnih položaja dostupno. Stari stripovi bez novih polja imaju dosadašnje položaje. PNG uključuje uređeni raspored.
+- Tri nova Guided Play vodiča; ažurirane upute za Builder i Comic. Radionice dostupne u Slobodno, odvojene od klasičnih kampanja, Smart Learninga i ekspedicija. Bez novih bodova, zvjezdica ili nagrada za slobodne radionice; podaci u postojećem lokalnom profilu i JSON sigurnosnoj kopiji. Pokreti mišem/dodirom, tipkovnica i kontrolne tipke. Animacija stroja i vlaka miruje na pauzi, nema animacijske petlje dok se ne pokrene.
+- Svih 36 igara, postojeći sadržaj, svih 60 MP3 zapisa i prethodni napredak zadržani. 271 offline resurs. Nema novih vanjskih ovisnosti.
+- Prije nadogradnje izvezi JSON sigurnosnu kopiju. Učitaj samo datoteke Update paketa ako si na v1.0.27.
+
+---
+
 # Kids World v1.0.27 — Advanced Learning
 
 - Math Adventure: odabir, samostalni unos cijelog broja ili kombinirani zadaci. Velika dodirna brojčana tipkovnica, fizička tipkovnica i Enter. Netočan ili nevaljani unos ne mijenja zadatak; točan odgovor automatski nastavlja nakon 1,4 sekunde aktivnog vremena. Interaktivni sat, bojanje razlomka i prepoznavanje oblika zadržavaju svoje kontrole. Rekordi pisanja su odvojeni od starog načina.
