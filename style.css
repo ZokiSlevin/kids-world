@@ -880,3 +880,18 @@ body.game-mode #kwLangToggle{display:none!important}
 @media(prefers-reduced-motion:reduce){.arcade-demo .demo-puck{transition:none}}
 .arcade-board{width:min(100%,360px,calc(58dvh * var(--arcade-ratio, .857)));max-height:none;object-fit:initial}
 @media(max-width:480px){.arcade-board{width:min(100%,360px,calc(52dvh * var(--arcade-ratio, .857)));max-height:none}}
+/* Classic Adventures: compact touch-friendly local game surfaces */
+.classic-board{touch-action:none;cursor:pointer;display:block}
+.classic-directions{display:grid;grid-template-columns:repeat(4,minmax(44px,1fr));gap:5px;width:min(100%,260px)}
+.classic-directions button{font-size:1.25rem;font-weight:800;min-height:44px;padding:4px 10px}
+.classic-panel .arcade-controls{align-items:center}
+.classic-gem-board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;width:min(100%,400px,calc(57dvh));touch-action:none;user-select:none;background:#14243d;border:1px solid #536b95;padding:5px;border-radius:12px;box-sizing:border-box}
+.classic-gem{display:grid;place-items:center;min-width:0;aspect-ratio:1/1;min-height:0;padding:0;border:1px solid #aebfe34f;border-radius:7px;background:#233b5c;box-shadow:none;cursor:pointer;color:#14243d;font-weight:900;touch-action:none;transition:opacity .18s,transform .18s}
+.classic-gem span{display:grid;place-items:center;width:78%;height:78%;font-size:clamp(.65rem,3vw,1.08rem);border-radius:29%;background:var(--gem-color);box-shadow:inset 0 2px 0 #ffffff66,inset 0 -3px 0 #00000028}
+.classic-gem.selected,.classic-gem.hint{outline:2px solid #ffe59d;outline-offset:-1px;background:#4d557a}
+.classic-gem.clearing{opacity:.3;transform:scale(.75)}
+.classic-gem:focus-visible{outline:2px solid #fff;outline-offset:1px;z-index:1}
+@media (max-width:480px){.classic-gem-board{gap:2px;width:min(100%,calc(54dvh),352px)}.classic-gem{border-radius:5px}.classic-directions{width:100%;max-width:260px}.classic-panel .arcade-controls{gap:5px}}
+@media(prefers-reduced-motion:reduce){.classic-gem{transition:none}}
+
+.classic-panel [hidden]{display:none!important}

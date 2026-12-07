@@ -1,3 +1,15 @@
+# Kids World v1.0.33 - Classic Adventures
+
+- 42 games total, including six Arcade & Classics games.
+- Blast Maze: 60 crystal mazes, removable magical obstacles, hint, keyboard and touch movement.
+- Crossing Adventure: 60 road and river crossings, moving lanes and floating platforms; safe retries.
+- Gem Match World: 60 match-three boards, cascades, combination bonus, hint and automatic reshuffle.
+- HR/EN, Smart Learning, Guided Play, mission rewards, profile stats, souvenirs, Family Edition and offline assets. Existing expeditions and rewards remain unchanged.
+- Each game includes Adventure, Classic, Endless and Relax. Completed campaign stages and records are saved; unfinished arcade rounds are not resumed after closing.
+- Export a JSON backup before overlaying the v1.0.32 Update. Add three new WebP covers to art/. No new runtime dependencies or online services.
+
+## Previous release notes
+
 # Kids World v1.0.32 - Retro Arcade
 
 - Fourth category: Arcade & Classics (39 games total).
