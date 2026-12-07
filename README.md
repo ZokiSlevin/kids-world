@@ -1,3 +1,12 @@
+## v1.0.36 – Arcade Integration
+
+- 8 regions, 16 expeditions, 48 stations and 16 collectible treasures. The original 12 expeditions and their rewards remain unchanged.
+- Six trophy display stands, and an additional crown for all 16 expeditions.
+- Local single-player arcade checkpoints for all 12 arcade titles: Adventure, Classic, Endless and Relax, including matching Smart Learning/Expedition context. One checkpoint per game and profile. Save in pause or exit dialog, automatic snapshots during play. Resuming begins paused. Local duels and the level editor are not checkpoint modes. Starting a new game may replace the old checkpoint; completing or discarding a game clears it.
+- Checkpoints are included in profile JSON backups. Sudden OS termination may lose the latest unsaved actions.
+- Improved Snake food placement and endless speed progression, bounded Box Puzzle undo history and pointer cancellation handling; corrected the Family Edition HTML report game count.
+- Offline manifest: 295 URLs, including the manifest itself.
+
 # Kids World v1.0.35 - Ultimate Arcade
 
 - 48 games, 12 per category. Space Defender, Tower Builder and Air Hockey World, each with 60 seeded challenges and three difficulty settings.
