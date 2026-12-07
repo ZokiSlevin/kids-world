@@ -1,3 +1,11 @@
+## v1.0.37.4 – Visual Universe (Phase 5: Logic Universe)
+
+- Refreshed all twelve logic game main covers, keeping the existing filenames, game IDs and game rules.
+- Original generated gallery artwork separated into individual text-free WebP covers (native crop resolution, without enlargement). These are illustrative scenes, not gameplay screenshots; some depicted boards are stylized.
+- Focal points and setup banner proportions refined for the logic category. Existing artwork in the other three categories and themed banners are unchanged.
+- 42/42 planned main cover replacements complete; six original covers retained. Higher-resolution art and detailed mechanic fidelity remain candidates for Visual Final Polish.
+- Offline manifest: 295 URLs, including the manifest itself.
+
 ## v1.0.37.3 – Visual Universe (Phase 4: Creative Universe)
 
 - Eight refreshed main covers: Fruit Catch, Dino World, Jump Adventure, Mini Golf World, Builder World, Little Chef, Train World and Comic Studio. Aquarium, Rocket Dash, Magic Paint and Turbo Racing retain their original covers.

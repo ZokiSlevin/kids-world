@@ -926,3 +926,14 @@ body.game-mode #kwLangToggle{display:none!important}
 .game-train .setup .game-art .cover-art{object-position:55% center;}
 .game-group .game-card[data-game="comic"] .game-art .cover-art,
 .game-comic .setup .game-art .cover-art{object-position:57% center;}
+
+
+/* v1.0.37.4 Visual Universe: retain logic-board subjects on narrow cards. */
+.logic-setup .logic-banner{aspect-ratio:2.75 / 1;max-height:260px;}
+@media (max-width:760px){
+ .logic-setup .logic-banner{aspect-ratio:2 / 1;}
+ .game-group .game-card[data-game="nonogram"] .cover-art,
+ .game-group .game-card[data-game="sudoku"] .cover-art,
+ .game-nonogram .logic-banner img,
+ .game-sudoku .setup .cover-art{object-position:60% center;}
+}
