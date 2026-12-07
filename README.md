@@ -1,3 +1,11 @@
+## v1.0.37.1 – Visual Universe (Phase 2)
+
+- Six additional original 3D-style arcade illustrations: Pinball Universe, Box Puzzle World, Pong Arena, Space Defender, Tower Builder and Air Hockey World.
+- All 12 Arcade & Classics main covers now use the refreshed art style. The 36 non-arcade covers and all alternate themed banners remain unchanged (six retained concepts; 30 further covers to redesign).
+- Existing responsive artwork layout retained. In narrow catalog/setup frames, Pong uses contain rather than a center crop so both paddles remain visible.
+- Local optimized WebP, original pixel dimensions, no text overlays or external dependencies. No changes to gameplay, profiles, rewards, audio or saved data.
+- Offline manifest: 295 URLs, including the manifest itself.
+
 ## v1.0.37 – Visual Universe (Phase 1)
 
 - Six new original 3D-style arcade illustrations: Brick Breaker, Bubble Pop, Snake, Blast Maze, Crossing Adventure and Gem Match.

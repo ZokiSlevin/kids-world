@@ -912,3 +912,10 @@ body.game-mode #kwLangToggle{display:none!important}
 @media (min-width:761px) and (max-width:1000px){.game-group .game-card .game-art{aspect-ratio:2.25 / 1;}}
 @media (max-width:760px){.game-group .game-card .game-art{aspect-ratio:2 / 1;}}
 .game-card[data-game="bubble"] .cover-art{object-position:58% center;}
+
+
+/* v1.0.37.1 Visual Universe: keep both Pong paddles visible in narrow frames. */
+@media (max-width:1000px){
+ .game-group .game-card[data-game="pong"] .game-art .cover-art,
+ .game-pong .setup .game-art .cover-art{object-fit:contain;background:radial-gradient(ellipse at center,#182955,#0e1838);}
+}
