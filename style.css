@@ -919,3 +919,10 @@ body.game-mode #kwLangToggle{display:none!important}
  .game-group .game-card[data-game="pong"] .game-art .cover-art,
  .game-pong .setup .game-art .cover-art{object-fit:contain;background:radial-gradient(ellipse at center,#182955,#0e1838);}
 }
+
+
+/* v1.0.37.3 Visual Universe: focal points for the wide creative covers. */
+.game-group .game-card[data-game="train"] .game-art .cover-art,
+.game-train .setup .game-art .cover-art{object-position:55% center;}
+.game-group .game-card[data-game="comic"] .game-art .cover-art,
+.game-comic .setup .game-art .cover-art{object-position:57% center;}

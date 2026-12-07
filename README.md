@@ -1,3 +1,11 @@
+## v1.0.37.3 – Visual Universe (Phase 4: Creative Universe)
+
+- Eight refreshed main covers: Fruit Catch, Dino World, Jump Adventure, Mini Golf World, Builder World, Little Chef, Train World and Comic Studio. Aquarium, Rocket Dash, Magic Paint and Turbo Racing retain their original covers.
+- Original text-free 3D-style generated artwork, cropped at native resolution and optimized locally as WebP. No changes to game rules, saved progress, rewards, audio or existing themed banners.
+- Responsive crop refinements for the wide train and comic illustrations, preserving the train engine and comic page in narrow frames.
+- Total redesigned main covers: 30 of 42 planned, with six retained; 12 logic covers remain.
+- Offline manifest: 295 URLs, including the manifest itself.
+
 ## v1.0.37.2 – Visual Universe (Phase 3: Learning Universe)
 
 - Ten refreshed main covers: Maze Adventure, Puzzle Mania, Math Adventure, Music and Dance, Word Adventure, World Explorer, Code Quest, English Quest, Science Lab and Nature Explorer. Balloons and Memory retain their original covers.
