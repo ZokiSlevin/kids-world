@@ -1,3 +1,13 @@
+# Kids World v1.0.35 - Ultimate Arcade
+
+- 48 games, 12 per category. Space Defender, Tower Builder and Air Hockey World, each with 60 seeded challenges and three difficulty settings.
+- Space Defender: moving crystals, shield, automatic or manual energy beam. Tower Builder: moving blocks, overlap, perfect alignment and attempts. Air Hockey: moving strikers, friction, goal openings, computer opponent and same-device duel.
+- HR/EN, Smart Learning, Guided Play, mission rewards, profile stats, souvenirs, Family Edition and offline assets. Existing expeditions and old medal conditions remain unchanged.
+- Adventure, Classic, Endless and Relax; local duel available in Air Hockey. Finished campaign stages and records are saved; unfinished arcade rounds are not resumed after closing.
+- Export a JSON backup before overlaying the v1.0.34 Update. Add three new WebP covers to art/. No new runtime dependencies or online services.
+
+## Previous release notes
+
 # Kids World v1.0.34 - Arcade Challenge
 
 - 45 games total, including nine Arcade & Classics games.
