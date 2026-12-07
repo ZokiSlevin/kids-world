@@ -895,3 +895,6 @@ body.game-mode #kwLangToggle{display:none!important}
 @media(prefers-reduced-motion:reduce){.classic-gem{transition:none}}
 
 .classic-panel [hidden]{display:none!important}
+/* Arcade Challenge */
+.challenge-panel .arcade-controls{align-items:center}.challenge-panel .arcade-controls button[hidden]{display:none!important}.challenge-panel canvas{touch-action:none}.challenge-panel #pinLeft,.challenge-panel #pinRight,.challenge-panel #pongLeft,.challenge-panel #pongRight{touch-action:none;user-select:none;min-height:44px}.challenge-panel #pinLeft:active,.challenge-panel #pinRight:active{background:#806a41;color:#fff4ce}.challenge-panel .arcade-controls button:focus-visible{outline:2px solid #ffdc80;outline-offset:2px}
+.challenge-panel #pinLaunch:not([hidden]){order:-1;flex-basis:100%;max-width:320px}.challenge-panel #pinLeft,.challenge-panel #pinRight{flex:1;max-width:156px}

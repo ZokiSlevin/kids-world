@@ -1,3 +1,15 @@
+# Kids World v1.0.34 - Arcade Challenge
+
+- 45 games total, including nine Arcade & Classics games.
+- Pinball Universe: 60 seeded table challenges, six themes, bumper collisions, flippers, keyboard and touch.
+- Box Puzzle World: 60 solvable 8 × 8 crate-pushing puzzles, undo, restart, hint, keyboard and swipe controls.
+- Pong Arena: 60 single-player challenges and same-device two-player mode. Local duel does not clear campaign stages.
+- HR/EN, Smart Learning, Guided Play, mission rewards, profile stats, souvenirs, Family Edition and offline assets. Existing expeditions and old medal conditions remain unchanged.
+- Each game includes Adventure, Classic, Endless and Relax (Box Puzzle has no move/time limits in any mode). Finished stages and records are saved; unfinished arcade rounds are not resumed after closing.
+- Export a JSON backup before overlaying the v1.0.33 Update. Add three new WebP covers to art/. No new runtime dependencies or online services.
+
+## Previous release notes
+
 # Kids World v1.0.33 - Classic Adventures
 
 - 42 games total, including six Arcade & Classics games.
