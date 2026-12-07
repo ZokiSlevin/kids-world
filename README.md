@@ -1,3 +1,12 @@
+## v1.0.37 – Visual Universe (Phase 1)
+
+- Six new original 3D-style arcade illustrations: Brick Breaker, Bubble Pop, Snake, Blast Maze, Crossing Adventure and Gem Match.
+- Responsive artwork aspect ratios for the game catalog, 2.75:1 on desktop, 2.25:1 on small desktop and 2:1 on mobile. Existing personalized covers, game setup layout and progress are preserved.
+- The remaining 42 main cover files are unchanged, including the six originals identified for retention. 36 further illustrations remain in the full redesign scope.
+- No gameplay, profile format, rewards, audio or new external dependencies.
+- All six images are local optimized WebP, with no text overlays baked into artwork.
+- Offline manifest: 295 URLs, including the manifest itself.
+
 ## v1.0.36 – Arcade Integration
 
 - 8 regions, 16 expeditions, 48 stations and 16 collectible treasures. The original 12 expeditions and their rewards remain unchanged.
