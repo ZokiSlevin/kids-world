@@ -31,7 +31,7 @@
  function musicPoster(stage){const raw=KW.playground.musicArt(stage,0);return enc(raw.replace('viewBox="0 0 640 320"','viewBox="0 25 640 270"'));}
  function art(g,o,p){
    const id=g.id;
-   if(one[id]){const [k,def]=one[id],val=chosen(g,o,k);if(id==='puzzle')return variant(id,val);return val===def?original(id):variant(id,val);}
+   if(one[id]){const [k,def]=one[id],val=chosen(g,o,k);if(id==='puzzle')return val===def&&!hasChoice(g,p)?original(id):variant(id,val);return val===def?original(id):variant(id,val);}
    if(id==='rocket'||id==='racing'){
      const a=chosen(g,o,'skin'),b=chosen(g,o,id==='rocket'?'sector':'track');
      return variant(id,`${a}-${b}`);

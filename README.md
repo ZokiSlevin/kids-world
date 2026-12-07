@@ -1,3 +1,12 @@
+## v1.0.37.2 – Visual Universe (Phase 3: Learning Universe)
+
+- Ten refreshed main covers: Maze Adventure, Puzzle Mania, Math Adventure, Music and Dance, Word Adventure, World Explorer, Code Quest, English Quest, Science Lab and Nature Explorer. Balloons and Memory retain their original covers.
+- Six new panoramic illustrations at native ~885 px width; four cropped from a previous illustration gallery at native ~445 px width, with no upscaling. The latter four are candidates for high-resolution replacement during Visual Final Polish.
+- The new Puzzle Mania main cover is used by default for profiles without a chosen picture; existing explicit themed choices remain unchanged. Other alternate banners remain intact.
+- Local WebP, HR/EN compatible, no changes to game rules, saved progress, rewards or audio.
+- Offline manifest: 295 URLs, including the manifest itself.
+- Total redesigned main covers: 22 of 42 planned, with six retained; 20 covers remain.
+
 ## v1.0.37.1 – Visual Universe (Phase 2)
 
 - Six additional original 3D-style arcade illustrations: Pinball Universe, Box Puzzle World, Pong Arena, Space Defender, Tower Builder and Air Hockey World.
