@@ -1,3 +1,11 @@
+## v1.0.38 – Visual Final Polish
+
+- Reviewed the visual presentation of all 48 main covers. Six replaced at higher native resolution: Falling Blocks, Robot Workshop, Star Switches, Sudoku World, Code Quest and English Quest. Other covers, including all alternative themes, retained. Illustrations are promotional concepts and not validated puzzle diagrams.
+- Refined shared dark-theme cards, category accents, vector navigation and category icons, home banner contrast, typography, reward states, dialogs, mobile header and touch targets. Existing gameplay and profile data format unchanged.
+- On compact mobile screens, version badge is hidden to keep main controls accessible; version remains visible in the More menu.
+- Offline asset list unchanged; hashes refreshed. No network service or external font dependency added.
+- Some remaining covers have lower native resolution; no artificial upscaling. This release does not certify physical Android or PWA operation.
+
 ## v1.0.37.4 – Visual Universe (Phase 5: Logic Universe)
 
 - Refreshed all twelve logic game main covers, keeping the existing filenames, game IDs and game rules.
