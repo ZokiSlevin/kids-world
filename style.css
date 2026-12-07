@@ -864,3 +864,19 @@ body:has(#gameContent.circuit-premium) .game-heading .back.kw-back-button {
 body.game-mode #kwLangToggle{display:none!important}
 @media(max-width:600px){#kwLangToggle{padding:5px 7px;min-width:44px}.top-actions{gap:4px}html[lang=en] .nav-label{overflow-wrap:anywhere}html[lang=en] .bottom-nav button{font-size:10px}}
 @media(max-width:360px){.topbar .build-label{display:none}.topbar .eyebrow{font-size:9px}.topbar .profile-button{min-width:0}.topbar .profile-button #profileName{max-width:45px;overflow:hidden;text-overflow:ellipsis}.top-actions{gap:3px}}
+/* Retro Arcade: compact board, consistent tap targets, independent of screen DPR. */
+.game-group.group-arcade{border-color:#54c7af88;background:linear-gradient(145deg,#235c5940,#18334d85)}
+.group-arcade .group-icon{background:linear-gradient(145deg,#55cbb2,#28787c);color:#eaffef}
+.group-arcade .group-count{color:#bbf6e5;background:#43caa41b;border-color:#76d3b24d}
+.arcade-panel{max-width:760px;margin:0 auto;min-width:0;display:grid;justify-items:center;gap:12px;padding:12px}
+.arcade-panel .hud{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0}
+.arcade-panel .hud-item{min-width:0;text-align:center;padding:6px;font-size:.86rem}.arcade-panel .hud-item strong{display:block;font-size:1.04rem;overflow-wrap:anywhere}
+.arcade-board{width:min(100%,360px);height:auto;max-height:58dvh;object-fit:contain;display:block;border:1px solid #7996c666;border-radius:14px;touch-action:none;user-select:none;background:#14243e}
+.arcade-message{min-height:1.35em;text-align:center;margin:0;font-size:.88rem}
+.arcade-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}.arcade-controls button{min-height:44px;min-width:44px;padding:8px 12px}.arcade-editor-tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.arcade-editor-tools button{min-width:44px;min-height:44px}.arcade-editor-tools button[aria-pressed=true]{outline:2px solid #ffd773}
+.arcade-editor{width:min(100%,440px);display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}.arcade-editor button{padding:0;min-width:0;aspect-ratio:1.25;color:#f5fbff;font-weight:800;border:1px solid #b5c8e366;border-radius:5px}
+.arcade-demo{width:min(100%,300px);margin:auto;display:block;border-radius:12px;background:#1e3558}.arcade-demo .demo-puck{transition:transform .35s ease}.arcade-demo-controls{display:flex;justify-content:center;gap:8px;margin-top:8px}
+@media(max-width:480px){.arcade-panel{padding:8px;gap:8px}.arcade-panel .hud-item{padding:4px 2px}.arcade-panel .hud-item span{font-size:.72rem}.arcade-board{max-height:52dvh}.arcade-controls button{font-size:.85rem;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.arcade-demo .demo-puck{transition:none}}
+.arcade-board{width:min(100%,360px,calc(58dvh * var(--arcade-ratio, .857)));max-height:none;object-fit:initial}
+@media(max-width:480px){.arcade-board{width:min(100%,360px,calc(52dvh * var(--arcade-ratio, .857)));max-height:none}}

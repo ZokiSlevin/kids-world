@@ -27,6 +27,8 @@
  ...window.KWAdventurePlus.catalog.map(g=>[g.id,g.emoji,g.name,g.id==='builder'?'dovršenih graditeljskih izazova':'dovršenih različitih razina',[1,5,20],p=>g.id==='builder'?wins(p,g.id):Object.keys(p.adventurePlus?.[g.id]?.courses||{}).length]),
  ...window.KWDiscoveryPlus.catalog.map(g=>[g.id,g.emoji,g.name,'dovršenih vježbi',[1,5,20],p=>wins(p,g.id)]),
  ...window.KWLogic.catalog.map(g=>[g.id,g.emoji,g.name,g.id==='blocks'?'različitih dovršenih misija':'riješenih različitih razina',g.id==='blocks'?[1,2,4]:[1,10,30],p=>window.KWLogic.solvedCount(p,g.id)])
+,
+ ...window.KWArcade.catalog.map(g=>[g.id,g.emoji,g.name,'dovršenih arkadnih razina',[1,10,window.KWArcade.counts[g.id]],p=>window.KWArcade.solved(p,g.id)])
  ];
  const missions=tracks.flatMap(([game,icon,title,unit,targets,value])=>targets.map((target,i)=>({id:`${game}-${i+1}`,game,icon,title:`${title} · ${['Bronca','Srebro','Zlato'][i]}`,desc:`${target} ${unit}`,target,value,xp:[25,50,100][i],stars:[5,10,20][i],tier:i+1})));
  const special=[

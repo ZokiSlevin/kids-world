@@ -1,3 +1,15 @@
+# Kids World v1.0.32 - Retro Arcade
+
+- Fourth category: Arcade & Classics (39 games total).
+- Brick Breaker World: 100 layouts, 10 themed worlds, power-ups and three custom level slots.
+- Bubble Pop World: 60 layouts, colour matching, rainbow bubbles and stone obstacles.
+- Snake Adventure: 60 challenges, fruit, obstacles and portals.
+- Croatian and English interface, local profiles, Smart Learning, Guided Play, missions and souvenirs.
+- Existing Connected Universe expeditions and earned treasures remain unchanged.
+- Export a JSON backup before updating from v1.0.31.1. Overlay the Update ZIP in the repository root, including the three new files under art/. No external services or dependencies.
+
+## Previous release notes
+
 # Kids World v1.0.31.1 - Bilingual Edition
 
 Expanded HR/EN localization. The Croatian source and saved profile format are retained.
